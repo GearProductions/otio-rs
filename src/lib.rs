@@ -29,6 +29,7 @@
 #![allow(clippy::neg_cmp_op_on_partial_ord)]
 
 pub mod compose;
+pub mod edit;
 pub mod error;
 pub mod schema;
 pub mod serial;
@@ -39,6 +40,7 @@ pub use compose::{
     Composition, Node, flatten_stack, flatten_tracks, range_in_parent, range_of_child, resolve, timeline_trimmed_to_range, track_trimmed_to_range,
     transformed_time, transformed_time_range, trimmed_range_in_parent, trimmed_range_of_child, visible_range,
 };
+pub use edit::{CompositionMut, ReferencePoint, fill, insert, overwrite, remove, ripple, roll, slice, slide, slip, trim};
 pub use error::{Error, ErrorKind, Result};
 pub use schema::*;
 pub use serial::{WriteOptions, from_json_file, from_json_str, timeline_from_json_str, to_json_file, to_json_string};
