@@ -31,6 +31,11 @@ pub enum ErrorKind {
     CannotTrimTransition,
     /// An edit that would leave the timeline in a state OTIO cannot represent.
     InvalidEdit,
+    /// An edit found no item where it needed one: nothing plays at the time, or a transition
+    /// does. OTIO's `NOT_AN_ITEM`.
+    NotAnItem,
+    /// A fill found no gap at the time. OTIO's `NOT_A_GAP`.
+    NotAGap,
     Io,
 }
 
@@ -55,6 +60,8 @@ impl ErrorKind {
             ErrorKind::CannotComputeAvailableRange => "cannot_compute_available_range",
             ErrorKind::CannotTrimTransition => "cannot_trim_transition",
             ErrorKind::InvalidEdit => "invalid_edit",
+            ErrorKind::NotAnItem => "not_an_item",
+            ErrorKind::NotAGap => "not_a_gap",
             ErrorKind::Io => "io",
         }
     }

@@ -40,11 +40,16 @@ println!("{} frame {}", clip.name(), source.value());
   ranges under transitions, a time mapped from any item to any other, what plays at a time, the
   clips in a range, a track or timeline trimmed to a range, a stack flattened to one track.
   Items are addressed by a path of child indices from the timeline's `tracks` stack.
+- **Editing** (`edit`): overwrite, insert, trim, slice, slip, slide, ripple, roll, fill (a 3 or
+  4 point edit) and remove, on a track or stack in place; an item is named by its child index. An
+  edit that is refused leaves the composition as it was. Ported from **OpenTimelineIO main
+  8d601ce, pre-0.19: no released OTIO has these yet** (0.18.1 does not), so they follow that
+  source rather than a release.
 - **Errors** carry a kind with a stable code (`key_not_found`, `unknown_schema` …) and a message
   that names the object and field.
 
-Not yet: OTIO's editing algorithms (overwrite, insert, slip, slide, ripple, roll), the CMX 3600
-EDL adapter, `.otioz` and `.otiod` bundles. Each is planned as its own change.
+Not yet: the CMX 3600 EDL adapter, `.otioz` and `.otiod` bundles. Each is planned as its own
+change.
 
 ## Checked against OpenTimelineIO
 
@@ -71,7 +76,35 @@ in `tests/conformance.rs`):
   are read; OTIO 0.18.1 refuses them. A marker read as `Marker.3` is written as `Marker.2`, as
   OTIO's downgrade does.
 
+### Editing
+
+No OpenTimelineIO release has the editing algorithms yet, so there is no release to ask for
+answers. `tests/edit.rs` instead carries every case of upstream's own tests
+(`tests/test_editAlgorithm.cpp` and `tests/test_edit_algo.py` at main 8d601ce) with the values
+upstream asserts, each naming the upstream test it came from, plus this library's own cases.
+Conformance fixtures written by OpenTimelineIO itself, as for the rest of the crate, will be
+generated once a release ships these algorithms.
+
+Where the edits deliberately differ from upstream (`KNOWN` in `tests/edit.rs`, each checked):
+
+- **No silent failures.** An edit that finds nothing to work on returns an error
+  (`not_an_item`, `not_a_gap`) where upstream only sets an error code or does nothing: no item
+  at the time or in the range, no gap to fill. So does a time inside a nested track or stack
+  (`not_a_child`; upstream carries on with index -1), sliding the first item, and a slide that
+  would use up the item before it (`invalid_edit`; upstream does nothing).
+- **Transitions beside slide and roll.** Sliding an item after a transition, or rolling an edge
+  next to one, is refused (`invalid_edit`); upstream dereferences a null item there.
+- **`fill` with `ReferencePoint::Fit`** is refused (`not_implemented`). Upstream places a bare
+  `Item` carrying a `LinearTimeWarp`, which an OTIO file has no schema for. `Source` and
+  `Sequence` work as upstream.
+- **Negative durations.** An edit that would give an item a negative duration (a ripple of the
+  end past the start, a trim into a gap past its end) is refused; upstream writes it.
+- **Items without a range.** An item with neither a source range nor an available range is
+  refused; upstream takes it to last 0 at rate 1.
+- **Cloning cannot fail.** Upstream's "fails gracefully" tests make cloning fail with a clip
+  that holds itself; a Rust value cannot, so those edits succeed.
+
 ## Licence
 
-Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE): the timing rules and test samples come
-from OpenTimelineIO, under the same licence.
+Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE): the timing rules, editing algorithms,
+test samples and the upstream edit test cases come from OpenTimelineIO, under the same licence.
