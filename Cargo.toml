@@ -1,0 +1,16 @@
+[package]
+name = "otio"
+description = "OpenTimelineIO in pure Rust: read, query, edit and write .otio timelines with no Python or C++. An independent implementation, not affiliated with the OpenTimelineIO project"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.90"
+license = "Apache-2.0"
+repository = "https://github.com/GearProductions/otio-rs"
+keywords = ["otio", "opentimelineio", "timeline", "editorial", "vfx"]
+categories = ["multimedia::video", "parser-implementations"]
+publish = false
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"

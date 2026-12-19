@@ -1,0 +1,14 @@
+{"OTIO_SCHEMA": "Timeline.1", "name": "legacy \u00e9\u0001 \"cut\"", "zz_custom": {"b": 1, "a": [1, 2.0, NaN]},
+ "metadata": {"when": {"OTIO_SCHEMA": "RationalTime.1", "value": 3, "rate": 24}, "odd": {"OTIO_SCHEMA": "Bogus.4", "y": 1, "x": {"k": 2, "j": 1}}, "big": 9223372036854775807, "neg": -0.0, "small": 0.00001},
+ "global_start_time": {"OTIO_SCHEMA": "RationalTime.1", "value": 86400, "rate": 24},
+ "tracks": {"OTIO_SCHEMA": "Stack.1", "name": "tracks", "children": [
+  {"OTIO_SCHEMA": "Sequence.1", "kind": "Video", "name": "V1", "children": [
+   {"OTIO_SCHEMA": "Clip.1", "name": "old", "extra_field": true,
+    "media_reference": {"OTIO_SCHEMA": "ExternalReference.1", "target_url": "file:///a.mov",
+      "available_range": {"OTIO_SCHEMA": "TimeRange.1", "start_time": {"OTIO_SCHEMA": "RationalTime.1", "value": 0, "rate": 24}, "duration": {"OTIO_SCHEMA": "RationalTime.1", "value": 200, "rate": 24}}},
+    "markers": [{"OTIO_SCHEMA": "Marker.1", "name": "note", "range": {"OTIO_SCHEMA": "TimeRange.1", "start_time": {"OTIO_SCHEMA": "RationalTime.1", "value": 5, "rate": 24}, "duration": {"OTIO_SCHEMA": "RationalTime.1", "value": 0, "rate": 24}}}]},
+   {"OTIO_SCHEMA": "Filler.1", "source_range": {"OTIO_SCHEMA": "TimeRange.1", "start_time": {"OTIO_SCHEMA": "RationalTime.1", "value": 0, "rate": 24}, "duration": {"OTIO_SCHEMA": "RationalTime.1", "value": 12, "rate": 24}}},
+   {"OTIO_SCHEMA": "Clip.1", "name": "no media", "media_reference": null,
+    "source_range": {"OTIO_SCHEMA": "TimeRange.1", "start_time": {"OTIO_SCHEMA": "RationalTime.1", "value": 1001, "rate": 24}, "duration": {"OTIO_SCHEMA": "RationalTime.1", "value": 30, "rate": 24}}}
+  ]}
+ ]}}

@@ -1,0 +1,622 @@
+{
+ "written": "{\n    \"OTIO_SCHEMA\": \"Timeline.1\",\n    \"metadata\": {},\n    \"name\": \"transition_test\",\n    \"global_start_time\": null,\n    \"tracks\": {\n        \"OTIO_SCHEMA\": \"Stack.1\",\n        \"metadata\": {},\n        \"name\": \"tracks\",\n        \"source_range\": null,\n        \"effects\": [],\n        \"markers\": [],\n        \"enabled\": true,\n        \"color\": null,\n        \"children\": [\n            {\n                \"OTIO_SCHEMA\": \"Track.1\",\n                \"metadata\": {},\n                \"name\": \"Track-001\",\n                \"source_range\": null,\n                \"effects\": [],\n                \"markers\": [],\n                \"enabled\": true,\n                \"color\": null,\n                \"children\": [\n                    {\n                        \"OTIO_SCHEMA\": \"Gap.1\",\n                        \"metadata\": {},\n                        \"name\": \"Gap A\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 8.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Clip.2\",\n                        \"metadata\": {},\n                        \"name\": \"Clip-001\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 3.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 3.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null,\n                        \"media_references\": {\n                            \"DEFAULT_MEDIA\": {\n                                \"OTIO_SCHEMA\": \"MissingReference.1\",\n                                \"metadata\": {},\n                                \"name\": \"\",\n                                \"available_range\": {\n                                    \"OTIO_SCHEMA\": \"TimeRange.1\",\n                                    \"duration\": {\n                                        \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                        \"rate\": 24.0,\n                                        \"value\": 8.0\n                                    },\n                                    \"start_time\": {\n                                        \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                        \"rate\": 24.0,\n                                        \"value\": 0.0\n                                    }\n                                },\n                                \"available_image_bounds\": {\n                                    \"OTIO_SCHEMA\": \"Box2d.1\",\n                                    \"min\": {\n                                        \"OTIO_SCHEMA\": \"V2d.1\",\n                                        \"x\": 0.0,\n                                        \"y\": 0.0\n                                    },\n                                    \"max\": {\n                                        \"OTIO_SCHEMA\": \"V2d.1\",\n                                        \"x\": 16.0,\n                                        \"y\": 9.0\n                                    }\n                                }\n                            }\n                        },\n                        \"active_media_reference_key\": \"DEFAULT_MEDIA\"\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Transition.1\",\n                        \"parameters\": {},\n                        \"metadata\": {},\n                        \"name\": \"Dissolve\",\n                        \"in_offset\": {\n                            \"OTIO_SCHEMA\": \"RationalTime.1\",\n                            \"rate\": 24.0,\n                            \"value\": 2.0\n                        },\n                        \"out_offset\": {\n                            \"OTIO_SCHEMA\": \"RationalTime.1\",\n                            \"rate\": 24.0,\n                            \"value\": 1.0\n                        },\n                        \"transition_type\": \"SMPTE_Dissolve\"\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Gap.1\",\n                        \"metadata\": {},\n                        \"name\": \"Gap B\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 8.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null\n                    }\n                ],\n                \"kind\": \"Video\"\n            }\n        ]\n    }\n}",
+ "written_compact": "{\"OTIO_SCHEMA\":\"Timeline.1\",\"metadata\":{},\"name\":\"transition_test\",\"global_start_time\":null,\"tracks\":{\"OTIO_SCHEMA\":\"Stack.1\",\"metadata\":{},\"name\":\"tracks\",\"source_range\":null,\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"children\":[{\"OTIO_SCHEMA\":\"Track.1\",\"metadata\":{},\"name\":\"Track-001\",\"source_range\":null,\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"children\":[{\"OTIO_SCHEMA\":\"Gap.1\",\"metadata\":{},\"name\":\"Gap A\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":8.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":0.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null},{\"OTIO_SCHEMA\":\"Clip.2\",\"metadata\":{},\"name\":\"Clip-001\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":3.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":3.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"media_references\":{\"DEFAULT_MEDIA\":{\"OTIO_SCHEMA\":\"MissingReference.1\",\"metadata\":{},\"name\":\"\",\"available_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":8.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":0.0}},\"available_image_bounds\":{\"OTIO_SCHEMA\":\"Box2d.1\",\"min\":{\"OTIO_SCHEMA\":\"V2d.1\",\"x\":0.0,\"y\":0.0},\"max\":{\"OTIO_SCHEMA\":\"V2d.1\",\"x\":16.0,\"y\":9.0}}}},\"active_media_reference_key\":\"DEFAULT_MEDIA\"},{\"OTIO_SCHEMA\":\"Transition.1\",\"parameters\":{},\"metadata\":{},\"name\":\"Dissolve\",\"in_offset\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":2.0},\"out_offset\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":1.0},\"transition_type\":\"SMPTE_Dissolve\"},{\"OTIO_SCHEMA\":\"Gap.1\",\"metadata\":{},\"name\":\"Gap B\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":8.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":0.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null}],\"kind\":\"Video\"}]}}",
+ "written_clip1": "{\n    \"OTIO_SCHEMA\": \"Timeline.1\",\n    \"metadata\": {},\n    \"name\": \"transition_test\",\n    \"global_start_time\": null,\n    \"tracks\": {\n        \"OTIO_SCHEMA\": \"Stack.1\",\n        \"metadata\": {},\n        \"name\": \"tracks\",\n        \"source_range\": null,\n        \"effects\": [],\n        \"markers\": [],\n        \"enabled\": true,\n        \"color\": null,\n        \"children\": [\n            {\n                \"OTIO_SCHEMA\": \"Track.1\",\n                \"metadata\": {},\n                \"name\": \"Track-001\",\n                \"source_range\": null,\n                \"effects\": [],\n                \"markers\": [],\n                \"enabled\": true,\n                \"color\": null,\n                \"children\": [\n                    {\n                        \"OTIO_SCHEMA\": \"Gap.1\",\n                        \"metadata\": {},\n                        \"name\": \"Gap A\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 8.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Clip.1\",\n                        \"color\": null,\n                        \"effects\": [],\n                        \"enabled\": true,\n                        \"markers\": [],\n                        \"media_reference\": {\n                            \"OTIO_SCHEMA\": \"MissingReference.1\",\n                            \"available_image_bounds\": {\n                                \"OTIO_SCHEMA\": \"Box2d.1\",\n                                \"max\": {\n                                    \"OTIO_SCHEMA\": \"V2d.1\",\n                                    \"x\": 16.0,\n                                    \"y\": 9.0\n                                },\n                                \"min\": {\n                                    \"OTIO_SCHEMA\": \"V2d.1\",\n                                    \"x\": 0.0,\n                                    \"y\": 0.0\n                                }\n                            },\n                            \"available_range\": {\n                                \"OTIO_SCHEMA\": \"TimeRange.1\",\n                                \"duration\": {\n                                    \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                    \"rate\": 24.0,\n                                    \"value\": 8.0\n                                },\n                                \"start_time\": {\n                                    \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                    \"rate\": 24.0,\n                                    \"value\": 0.0\n                                }\n                            },\n                            \"metadata\": {},\n                            \"name\": \"\"\n                        },\n                        \"metadata\": {},\n                        \"name\": \"Clip-001\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 3.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 3.0\n                            }\n                        }\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Transition.1\",\n                        \"parameters\": {},\n                        \"metadata\": {},\n                        \"name\": \"Dissolve\",\n                        \"in_offset\": {\n                            \"OTIO_SCHEMA\": \"RationalTime.1\",\n                            \"rate\": 24.0,\n                            \"value\": 2.0\n                        },\n                        \"out_offset\": {\n                            \"OTIO_SCHEMA\": \"RationalTime.1\",\n                            \"rate\": 24.0,\n                            \"value\": 1.0\n                        },\n                        \"transition_type\": \"SMPTE_Dissolve\"\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Gap.1\",\n                        \"metadata\": {},\n                        \"name\": \"Gap B\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 8.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null\n                    }\n                ],\n                \"kind\": \"Video\"\n            }\n        ]\n    }\n}",
+ "answers": {
+  "duration": {
+   "ok": [
+    19.0,
+    24.0
+   ]
+  },
+  "items": [
+   {
+    "path": [
+     0
+    ],
+    "schema": "Track",
+    "name": "Track-001",
+    "range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       19.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       19.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      19.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       19.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       19.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       19.0,
+       24.0
+      ]
+     ]
+    }
+   },
+   {
+    "path": [
+     0,
+     0
+    ],
+    "schema": "Gap",
+    "name": "Gap A",
+    "range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       8.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       8.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      8.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       8.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       8.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "NotImplementedError"
+    }
+   },
+   {
+    "path": [
+     0,
+     1
+    ],
+    "schema": "Clip",
+    "name": "Clip-001",
+    "range_in_parent": {
+     "ok": [
+      [
+       8.0,
+       24.0
+      ],
+      [
+       3.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       8.0,
+       24.0
+      ],
+      [
+       3.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      3.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       3.0,
+       24.0
+      ],
+      [
+       3.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       3.0,
+       24.0
+      ],
+      [
+       4.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       8.0,
+       24.0
+      ]
+     ]
+    }
+   },
+   {
+    "path": [
+     0,
+     2
+    ],
+    "schema": "Transition",
+    "name": "Dissolve",
+    "range_in_parent": {
+     "ok": [
+      [
+       9.0,
+       24.0
+      ],
+      [
+       3.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       9.0,
+       24.0
+      ],
+      [
+       3.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      3.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "path": [
+     0,
+     3
+    ],
+    "schema": "Gap",
+    "name": "Gap B",
+    "range_in_parent": {
+     "ok": [
+      [
+       11.0,
+       24.0
+      ],
+      [
+       8.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       11.0,
+       24.0
+      ],
+      [
+       8.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      8.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       8.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       -2.0,
+       24.0
+      ],
+      [
+       10.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "NotImplementedError"
+    }
+   }
+  ],
+  "child_at_time": [
+   {
+    "frame": 0,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": [
+      0
+     ]
+    }
+   },
+   {
+    "frame": 0,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "frame": 1,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": [
+      0
+     ]
+    }
+   },
+   {
+    "frame": 1,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "frame": 6,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": [
+      0
+     ]
+    }
+   },
+   {
+    "frame": 6,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "frame": 9,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": [
+      0
+     ]
+    }
+   },
+   {
+    "frame": 9,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "frame": 18,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": [
+      0
+     ]
+    }
+   },
+   {
+    "frame": 18,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": [
+      0,
+      3
+     ]
+    }
+   },
+   {
+    "frame": 19,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": null
+    }
+   },
+   {
+    "frame": 19,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": null
+    }
+   }
+  ],
+  "find_clips": {
+   "ok": [
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  "find_clips_range": {
+   "range": [
+    [
+     4.0,
+     24.0
+    ],
+    [
+     6.0,
+     24.0
+    ]
+   ],
+   "result": {
+    "ok": [
+     [
+      0,
+      1
+     ]
+    ]
+   }
+  },
+  "transformed_time": [
+   {
+    "to": [
+     0,
+     1
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -5.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     1
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -4.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     1
+    ],
+    "frame": 6,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      1.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     1
+    ],
+    "frame": 9,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      4.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     0,
+     1
+    ],
+    "value": 3.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      8.0,
+      24.0
+     ]
+    }
+   }
+  ],
+  "flatten": {
+   "ok": [
+    [
+     "Gap",
+     "Gap A",
+     [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       8.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Clip",
+     "Clip-001",
+     [
+      [
+       3.0,
+       24.0
+      ],
+      [
+       3.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Transition",
+     "Dissolve",
+     null
+    ],
+    [
+     "Gap",
+     "Gap B",
+     [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       8.0,
+       24.0
+      ]
+     ]
+    ]
+   ]
+  },
+  "trimmed": [
+   {
+    "track": 0,
+    "range": [
+     [
+      4.0,
+      24.0
+     ],
+     [
+      6.0,
+      24.0
+     ]
+    ],
+    "result": {
+     "error": "CannotTrimTransitionsError"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,1576 @@
+{
+ "written_skipped": "Marker.3 is newer than OpenTimelineIO 0.18.1",
+ "answers": {
+  "duration": {
+   "ok": [
+    1049.0,
+    24.0
+   ]
+  },
+  "items": [
+   {
+    "path": [
+     0
+    ],
+    "schema": "Track",
+    "name": "V",
+    "range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       1049.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       1049.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      1049.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       -86243.0,
+       24.0
+      ],
+      [
+       1049.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       -86243.0,
+       24.0
+      ],
+      [
+       1049.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       1049.0,
+       24.0
+      ]
+     ]
+    }
+   },
+   {
+    "path": [
+     0,
+     0
+    ],
+    "schema": "Clip",
+    "name": "ZZ100_501 (LAY3)",
+    "range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       31.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "error": "ValueError"
+    },
+    "duration": {
+     "ok": [
+      31.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       86501.0,
+       24.0
+      ],
+      [
+       31.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       86501.0,
+       24.0
+      ],
+      [
+       31.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "CannotComputeAvailableRangeError"
+    }
+   },
+   {
+    "path": [
+     0,
+     1
+    ],
+    "schema": "Clip",
+    "name": "ZZ100_502A (LAY3)",
+    "range_in_parent": {
+     "ok": [
+      [
+       31.0,
+       24.0
+      ],
+      [
+       50.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "error": "ValueError"
+    },
+    "duration": {
+     "ok": [
+      50.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       86557.0,
+       24.0
+      ],
+      [
+       50.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       86557.0,
+       24.0
+      ],
+      [
+       50.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "CannotComputeAvailableRangeError"
+    }
+   },
+   {
+    "path": [
+     0,
+     2
+    ],
+    "schema": "Clip",
+    "name": "ZZ100_503A (LAY1)",
+    "range_in_parent": {
+     "ok": [
+      [
+       81.0,
+       24.0
+      ],
+      [
+       28.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "error": "ValueError"
+    },
+    "duration": {
+     "ok": [
+      28.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       86601.0,
+       24.0
+      ],
+      [
+       28.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       86601.0,
+       24.0
+      ],
+      [
+       28.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "CannotComputeAvailableRangeError"
+    }
+   },
+   {
+    "path": [
+     0,
+     3
+    ],
+    "schema": "Clip",
+    "name": "ZZ100_504C (LAY1)",
+    "range_in_parent": {
+     "ok": [
+      [
+       109.0,
+       24.0
+      ],
+      [
+       115.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "error": "ValueError"
+    },
+    "duration": {
+     "ok": [
+      115.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       86641.0,
+       24.0
+      ],
+      [
+       115.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       86641.0,
+       24.0
+      ],
+      [
+       115.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "CannotComputeAvailableRangeError"
+    }
+   },
+   {
+    "path": [
+     0,
+     4
+    ],
+    "schema": "Clip",
+    "name": "ZZ100_504B (LAY1)",
+    "range_in_parent": {
+     "ok": [
+      [
+       224.0,
+       24.0
+      ],
+      [
+       101.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "error": "ValueError"
+    },
+    "duration": {
+     "ok": [
+      101.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       86753.0,
+       24.0
+      ],
+      [
+       101.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       86753.0,
+       24.0
+      ],
+      [
+       101.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "CannotComputeAvailableRangeError"
+    }
+   },
+   {
+    "path": [
+     0,
+     5
+    ],
+    "schema": "Clip",
+    "name": "ZZ100_507C (LAY2)",
+    "range_in_parent": {
+     "ok": [
+      [
+       325.0,
+       24.0
+      ],
+      [
+       161.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "error": "ValueError"
+    },
+    "duration": {
+     "ok": [
+      161.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       86501.0,
+       24.0
+      ],
+      [
+       161.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       86501.0,
+       24.0
+      ],
+      [
+       161.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "CannotComputeAvailableRangeError"
+    }
+   },
+   {
+    "path": [
+     0,
+     6
+    ],
+    "schema": "Clip",
+    "name": "ZZ100_508 (LAY2)",
+    "range_in_parent": {
+     "ok": [
+      [
+       486.0,
+       24.0
+      ],
+      [
+       170.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "error": "ValueError"
+    },
+    "duration": {
+     "ok": [
+      170.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       86628.0,
+       24.0
+      ],
+      [
+       170.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       86628.0,
+       24.0
+      ],
+      [
+       170.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "CannotComputeAvailableRangeError"
+    }
+   },
+   {
+    "path": [
+     0,
+     7
+    ],
+    "schema": "Clip",
+    "name": "ZZ100_510 (LAY1)",
+    "range_in_parent": {
+     "ok": [
+      [
+       656.0,
+       24.0
+      ],
+      [
+       136.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "error": "ValueError"
+    },
+    "duration": {
+     "ok": [
+      136.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       86722.0,
+       24.0
+      ],
+      [
+       136.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       86722.0,
+       24.0
+      ],
+      [
+       136.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "CannotComputeAvailableRangeError"
+    }
+   },
+   {
+    "path": [
+     0,
+     8
+    ],
+    "schema": "Clip",
+    "name": "ZZ100_510B (LAY1)",
+    "range_in_parent": {
+     "ok": [
+      [
+       792.0,
+       24.0
+      ],
+      [
+       257.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "error": "ValueError"
+    },
+    "duration": {
+     "ok": [
+      257.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       86501.0,
+       24.0
+      ],
+      [
+       257.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       86501.0,
+       24.0
+      ],
+      [
+       257.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "CannotComputeAvailableRangeError"
+    }
+   }
+  ],
+  "child_at_time": [
+   {
+    "frame": 0,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": [
+      0
+     ]
+    }
+   },
+   {
+    "frame": 0,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": null
+    }
+   },
+   {
+    "frame": 1,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": [
+      0
+     ]
+    }
+   },
+   {
+    "frame": 1,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": null
+    }
+   },
+   {
+    "frame": 349,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": [
+      0
+     ]
+    }
+   },
+   {
+    "frame": 349,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": null
+    }
+   },
+   {
+    "frame": 524,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": [
+      0
+     ]
+    }
+   },
+   {
+    "frame": 524,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": null
+    }
+   },
+   {
+    "frame": 1048,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": [
+      0
+     ]
+    }
+   },
+   {
+    "frame": 1048,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": null
+    }
+   },
+   {
+    "frame": 1049,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": null
+    }
+   },
+   {
+    "frame": 1049,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": null
+    }
+   }
+  ],
+  "find_clips": {
+   "ok": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ]
+   ]
+  },
+  "find_clips_range": {
+   "range": [
+    [
+     262.0,
+     24.0
+    ],
+    [
+     349.0,
+     24.0
+    ]
+   ],
+   "result": {
+    "ok": []
+   }
+  },
+  "transformed_time": [
+   {
+    "to": [
+     0,
+     0
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      258.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     0
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      259.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     0
+    ],
+    "frame": 349,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      607.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     0
+    ],
+    "frame": 524,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      782.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     0,
+     0
+    ],
+    "value": 86501.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      86243.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     1
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      283.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     1
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      284.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     1
+    ],
+    "frame": 349,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      632.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     1
+    ],
+    "frame": 524,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      807.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     0,
+     1
+    ],
+    "value": 86557.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      86274.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     2
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      277.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     2
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      278.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     2
+    ],
+    "frame": 349,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      626.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     2
+    ],
+    "frame": 524,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      801.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     0,
+     2
+    ],
+    "value": 86601.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      86324.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     3
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      289.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     3
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      290.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     3
+    ],
+    "frame": 349,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      638.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     3
+    ],
+    "frame": 524,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      813.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     0,
+     3
+    ],
+    "value": 86641.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      86352.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     4
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      286.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     4
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      287.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     4
+    ],
+    "frame": 349,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      635.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     4
+    ],
+    "frame": 524,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      810.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     0,
+     4
+    ],
+    "value": 86753.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      86467.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     5
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -67.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     5
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -66.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     5
+    ],
+    "frame": 349,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      282.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     5
+    ],
+    "frame": 524,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      457.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     0,
+     5
+    ],
+    "value": 86501.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      86568.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     6
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -101.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     6
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -100.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     6
+    ],
+    "frame": 349,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      248.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     6
+    ],
+    "frame": 524,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      423.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     0,
+     6
+    ],
+    "value": 86628.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      86729.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     7
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -177.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     7
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -176.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     7
+    ],
+    "frame": 349,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      172.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     7
+    ],
+    "frame": 524,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      347.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     0,
+     7
+    ],
+    "value": 86722.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      86899.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     8
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -534.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     8
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -533.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     8
+    ],
+    "frame": 349,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -185.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     8
+    ],
+    "frame": 524,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -10.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     0,
+     8
+    ],
+    "value": 86501.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      87035.0,
+      24.0
+     ]
+    }
+   }
+  ],
+  "flatten": {
+   "ok": [
+    [
+     "Clip",
+     "ZZ100_501 (LAY3)",
+     [
+      [
+       86501.0,
+       24.0
+      ],
+      [
+       31.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Clip",
+     "ZZ100_502A (LAY3)",
+     [
+      [
+       86557.0,
+       24.0
+      ],
+      [
+       50.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Clip",
+     "ZZ100_503A (LAY1)",
+     [
+      [
+       86601.0,
+       24.0
+      ],
+      [
+       28.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Clip",
+     "ZZ100_504C (LAY1)",
+     [
+      [
+       86641.0,
+       24.0
+      ],
+      [
+       115.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Clip",
+     "ZZ100_504B (LAY1)",
+     [
+      [
+       86753.0,
+       24.0
+      ],
+      [
+       101.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Clip",
+     "ZZ100_507C (LAY2)",
+     [
+      [
+       86501.0,
+       24.0
+      ],
+      [
+       161.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Clip",
+     "ZZ100_508 (LAY2)",
+     [
+      [
+       86628.0,
+       24.0
+      ],
+      [
+       170.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Clip",
+     "ZZ100_510 (LAY1)",
+     [
+      [
+       86722.0,
+       24.0
+      ],
+      [
+       136.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Clip",
+     "ZZ100_510B (LAY1)",
+     [
+      [
+       86501.0,
+       24.0
+      ],
+      [
+       257.0,
+       24.0
+      ]
+     ]
+    ]
+   ]
+  },
+  "trimmed": [
+   {
+    "track": 0,
+    "range": [
+     [
+      262.0,
+      24.0
+     ],
+     [
+      349.0,
+      24.0
+     ]
+    ],
+    "result": {
+     "ok": [
+      [
+       "Clip",
+       "ZZ100_504B (LAY1)",
+       [
+        [
+         86791.0,
+         24.0
+        ],
+        [
+         63.0,
+         24.0
+        ]
+       ]
+      ],
+      [
+       "Clip",
+       "ZZ100_507C (LAY2)",
+       [
+        [
+         86501.0,
+         24.0
+        ],
+        [
+         161.0,
+         24.0
+        ]
+       ]
+      ],
+      [
+       "Clip",
+       "ZZ100_508 (LAY2)",
+       [
+        [
+         86628.0,
+         24.0
+        ],
+        [
+         125.0,
+         24.0
+        ]
+       ]
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}
