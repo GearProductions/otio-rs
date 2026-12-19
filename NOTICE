@@ -1,0 +1,24 @@
+otio-rs (the otio crate): OpenTimelineIO in pure Rust
+Copyright 2026 Gear Productions
+
+This product includes software developed by Gear Productions.
+
+It is an independent implementation of the OpenTimelineIO file format and of its timing rules. It
+is not affiliated with or endorsed by the OpenTimelineIO project or the Academy Software
+Foundation. Its time arithmetic, timecode conversions, composition timing, flatten and trim
+algorithms and JSON layout are ported from OpenTimelineIO's C++ core, and its test fixtures under
+tests/fixtures/upstream are OpenTimelineIO's sample files:
+
+    OpenTimelineIO
+    Copyright Contributors to the OpenTimelineIO project.
+    All rights reserved.
+
+    This product includes software developed at:
+
+    Pixar (http://www.pixar.com/).
+
+    Licensed under the Apache License, Version 2.0.
+    https://github.com/AcademySoftwareFoundation/OpenTimelineIO
+
+"Gear" and the Gear logos are names and marks of Gear Productions. The licence does not grant
+the right to use them, except to say where the software comes from.
