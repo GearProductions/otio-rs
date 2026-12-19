@@ -1,0 +1,1658 @@
+{
+ "written": "{\n    \"OTIO_SCHEMA\": \"Timeline.1\",\n    \"metadata\": {},\n    \"name\": \"My Timeline\",\n    \"global_start_time\": null,\n    \"tracks\": {\n        \"OTIO_SCHEMA\": \"Stack.1\",\n        \"metadata\": {},\n        \"name\": \"Top Level Stack\",\n        \"source_range\": null,\n        \"effects\": [],\n        \"markers\": [],\n        \"enabled\": true,\n        \"color\": null,\n        \"children\": [\n            {\n                \"OTIO_SCHEMA\": \"Track.1\",\n                \"metadata\": {},\n                \"name\": \"Top Level Track\",\n                \"source_range\": null,\n                \"effects\": [],\n                \"markers\": [],\n                \"enabled\": true,\n                \"color\": null,\n                \"children\": [\n                    {\n                        \"OTIO_SCHEMA\": \"Clip.2\",\n                        \"metadata\": {},\n                        \"name\": \"Normal Clip 1\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 238.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 135.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null,\n                        \"media_references\": {\n                            \"DEFAULT_MEDIA\": {\n                                \"OTIO_SCHEMA\": \"MissingReference.1\",\n                                \"metadata\": {},\n                                \"name\": \"\",\n                                \"available_range\": null,\n                                \"available_image_bounds\": null\n                            }\n                        },\n                        \"active_media_reference_key\": \"DEFAULT_MEDIA\"\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Stack.1\",\n                        \"metadata\": {},\n                        \"name\": \"Nested Stack 1\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 31.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null,\n                        \"children\": [\n                            {\n                                \"OTIO_SCHEMA\": \"Clip.2\",\n                                \"metadata\": {},\n                                \"name\": \"Clip Inside A Stack 1\",\n                                \"source_range\": {\n                                    \"OTIO_SCHEMA\": \"TimeRange.1\",\n                                    \"duration\": {\n                                        \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                        \"rate\": 24.0,\n                                        \"value\": 37.0\n                                    },\n                                    \"start_time\": {\n                                        \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                        \"rate\": 24.0,\n                                        \"value\": 373.0\n                                    }\n                                },\n                                \"effects\": [],\n                                \"markers\": [],\n                                \"enabled\": true,\n                                \"color\": null,\n                                \"media_references\": {\n                                    \"DEFAULT_MEDIA\": {\n                                        \"OTIO_SCHEMA\": \"MissingReference.1\",\n                                        \"metadata\": {},\n                                        \"name\": \"\",\n                                        \"available_range\": null,\n                                        \"available_image_bounds\": null\n                                    }\n                                },\n                                \"active_media_reference_key\": \"DEFAULT_MEDIA\"\n                            }\n                        ]\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Clip.2\",\n                        \"metadata\": {},\n                        \"name\": \"Normal Clip 2\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 33.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 101.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null,\n                        \"media_references\": {\n                            \"DEFAULT_MEDIA\": {\n                                \"OTIO_SCHEMA\": \"MissingReference.1\",\n                                \"metadata\": {},\n                                \"name\": \"\",\n                                \"available_range\": null,\n                                \"available_image_bounds\": null\n                            }\n                        },\n                        \"active_media_reference_key\": \"DEFAULT_MEDIA\"\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Stack.1\",\n                        \"metadata\": {},\n                        \"name\": \"Nested Stack 2 (with effects)\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 29.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [\n                            {\n                                \"OTIO_SCHEMA\": \"LinearTimeWarp.1\",\n                                \"metadata\": {},\n                                \"name\": \"\",\n                                \"effect_name\": \"LinearTimeWarp\",\n                                \"enabled\": true,\n                                \"time_scalar\": 0.8545454551724138\n                            }\n                        ],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null,\n                        \"children\": [\n                            {\n                                \"OTIO_SCHEMA\": \"Clip.2\",\n                                \"metadata\": {},\n                                \"name\": \"Clip Inside A Stack 2\",\n                                \"source_range\": {\n                                    \"OTIO_SCHEMA\": \"TimeRange.1\",\n                                    \"duration\": {\n                                        \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                        \"rate\": 24.0,\n                                        \"value\": 24.0\n                                    },\n                                    \"start_time\": {\n                                        \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                        \"rate\": 24.0,\n                                        \"value\": 429.0\n                                    }\n                                },\n                                \"effects\": [],\n                                \"markers\": [],\n                                \"enabled\": true,\n                                \"color\": null,\n                                \"media_references\": {\n                                    \"DEFAULT_MEDIA\": {\n                                        \"OTIO_SCHEMA\": \"MissingReference.1\",\n                                        \"metadata\": {},\n                                        \"name\": \"\",\n                                        \"available_range\": null,\n                                        \"available_image_bounds\": null\n                                    }\n                                },\n                                \"active_media_reference_key\": \"DEFAULT_MEDIA\"\n                            }\n                        ]\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Clip.2\",\n                        \"metadata\": {},\n                        \"name\": \"Normal Clip 3\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 63.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 179.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null,\n                        \"media_references\": {\n                            \"DEFAULT_MEDIA\": {\n                                \"OTIO_SCHEMA\": \"MissingReference.1\",\n                                \"metadata\": {},\n                                \"name\": \"\",\n                                \"available_range\": null,\n                                \"available_image_bounds\": null\n                            }\n                        },\n                        \"active_media_reference_key\": \"DEFAULT_MEDIA\"\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Track.1\",\n                        \"metadata\": {},\n                        \"name\": \"Nested Track\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 4.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [\n                            {\n                                \"OTIO_SCHEMA\": \"FreezeFrame.1\",\n                                \"metadata\": {},\n                                \"name\": \"\",\n                                \"effect_name\": \"FreezeFrame\",\n                                \"enabled\": true,\n                                \"time_scalar\": 0.0\n                            }\n                        ],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null,\n                        \"children\": [\n                            {\n                                \"OTIO_SCHEMA\": \"Clip.2\",\n                                \"metadata\": {},\n                                \"name\": \"Clip Inside A Track\",\n                                \"source_range\": {\n                                    \"OTIO_SCHEMA\": \"TimeRange.1\",\n                                    \"duration\": {\n                                        \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                        \"rate\": 24.0,\n                                        \"value\": 1.0\n                                    },\n                                    \"start_time\": {\n                                        \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                        \"rate\": 24.0,\n                                        \"value\": 471.0\n                                    }\n                                },\n                                \"effects\": [],\n                                \"markers\": [],\n                                \"enabled\": true,\n                                \"color\": null,\n                                \"media_references\": {\n                                    \"DEFAULT_MEDIA\": {\n                                        \"OTIO_SCHEMA\": \"MissingReference.1\",\n                                        \"metadata\": {},\n                                        \"name\": \"\",\n                                        \"available_range\": null,\n                                        \"available_image_bounds\": null\n                                    }\n                                },\n                                \"active_media_reference_key\": \"DEFAULT_MEDIA\"\n                            }\n                        ],\n                        \"kind\": \"Video\"\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Clip.2\",\n                        \"metadata\": {},\n                        \"name\": \"Normal Clip 4\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 238.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 135.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null,\n                        \"media_references\": {\n                            \"DEFAULT_MEDIA\": {\n                                \"OTIO_SCHEMA\": \"MissingReference.1\",\n                                \"metadata\": {},\n                                \"name\": \"\",\n                                \"available_range\": null,\n                                \"available_image_bounds\": null\n                            }\n                        },\n                        \"active_media_reference_key\": \"DEFAULT_MEDIA\"\n                    }\n                ],\n                \"kind\": \"Video\"\n            }\n        ]\n    }\n}",
+ "written_compact": "{\"OTIO_SCHEMA\":\"Timeline.1\",\"metadata\":{},\"name\":\"My Timeline\",\"global_start_time\":null,\"tracks\":{\"OTIO_SCHEMA\":\"Stack.1\",\"metadata\":{},\"name\":\"Top Level Stack\",\"source_range\":null,\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"children\":[{\"OTIO_SCHEMA\":\"Track.1\",\"metadata\":{},\"name\":\"Top Level Track\",\"source_range\":null,\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"children\":[{\"OTIO_SCHEMA\":\"Clip.2\",\"metadata\":{},\"name\":\"Normal Clip 1\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":238.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":135.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"media_references\":{\"DEFAULT_MEDIA\":{\"OTIO_SCHEMA\":\"MissingReference.1\",\"metadata\":{},\"name\":\"\",\"available_range\":null,\"available_image_bounds\":null}},\"active_media_reference_key\":\"DEFAULT_MEDIA\"},{\"OTIO_SCHEMA\":\"Stack.1\",\"metadata\":{},\"name\":\"Nested Stack 1\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":31.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":0.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"children\":[{\"OTIO_SCHEMA\":\"Clip.2\",\"metadata\":{},\"name\":\"Clip Inside A Stack 1\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":37.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":373.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"media_references\":{\"DEFAULT_MEDIA\":{\"OTIO_SCHEMA\":\"MissingReference.1\",\"metadata\":{},\"name\":\"\",\"available_range\":null,\"available_image_bounds\":null}},\"active_media_reference_key\":\"DEFAULT_MEDIA\"}]},{\"OTIO_SCHEMA\":\"Clip.2\",\"metadata\":{},\"name\":\"Normal Clip 2\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":33.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":101.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"media_references\":{\"DEFAULT_MEDIA\":{\"OTIO_SCHEMA\":\"MissingReference.1\",\"metadata\":{},\"name\":\"\",\"available_range\":null,\"available_image_bounds\":null}},\"active_media_reference_key\":\"DEFAULT_MEDIA\"},{\"OTIO_SCHEMA\":\"Stack.1\",\"metadata\":{},\"name\":\"Nested Stack 2 (with effects)\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":29.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":0.0}},\"effects\":[{\"OTIO_SCHEMA\":\"LinearTimeWarp.1\",\"metadata\":{},\"name\":\"\",\"effect_name\":\"LinearTimeWarp\",\"enabled\":true,\"time_scalar\":0.8545454551724138}],\"markers\":[],\"enabled\":true,\"color\":null,\"children\":[{\"OTIO_SCHEMA\":\"Clip.2\",\"metadata\":{},\"name\":\"Clip Inside A Stack 2\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":24.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":429.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"media_references\":{\"DEFAULT_MEDIA\":{\"OTIO_SCHEMA\":\"MissingReference.1\",\"metadata\":{},\"name\":\"\",\"available_range\":null,\"available_image_bounds\":null}},\"active_media_reference_key\":\"DEFAULT_MEDIA\"}]},{\"OTIO_SCHEMA\":\"Clip.2\",\"metadata\":{},\"name\":\"Normal Clip 3\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":63.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":179.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"media_references\":{\"DEFAULT_MEDIA\":{\"OTIO_SCHEMA\":\"MissingReference.1\",\"metadata\":{},\"name\":\"\",\"available_range\":null,\"available_image_bounds\":null}},\"active_media_reference_key\":\"DEFAULT_MEDIA\"},{\"OTIO_SCHEMA\":\"Track.1\",\"metadata\":{},\"name\":\"Nested Track\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":4.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":0.0}},\"effects\":[{\"OTIO_SCHEMA\":\"FreezeFrame.1\",\"metadata\":{},\"name\":\"\",\"effect_name\":\"FreezeFrame\",\"enabled\":true,\"time_scalar\":0.0}],\"markers\":[],\"enabled\":true,\"color\":null,\"children\":[{\"OTIO_SCHEMA\":\"Clip.2\",\"metadata\":{},\"name\":\"Clip Inside A Track\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":1.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":471.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"media_references\":{\"DEFAULT_MEDIA\":{\"OTIO_SCHEMA\":\"MissingReference.1\",\"metadata\":{},\"name\":\"\",\"available_range\":null,\"available_image_bounds\":null}},\"active_media_reference_key\":\"DEFAULT_MEDIA\"}],\"kind\":\"Video\"},{\"OTIO_SCHEMA\":\"Clip.2\",\"metadata\":{},\"name\":\"Normal Clip 4\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":238.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":135.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"media_references\":{\"DEFAULT_MEDIA\":{\"OTIO_SCHEMA\":\"MissingReference.1\",\"metadata\":{},\"name\":\"\",\"available_range\":null,\"available_image_bounds\":null}},\"active_media_reference_key\":\"DEFAULT_MEDIA\"}],\"kind\":\"Video\"}]}}",
+ "written_clip1": "{\n    \"OTIO_SCHEMA\": \"Timeline.1\",\n    \"metadata\": {},\n    \"name\": \"My Timeline\",\n    \"global_start_time\": null,\n    \"tracks\": {\n        \"OTIO_SCHEMA\": \"Stack.1\",\n        \"metadata\": {},\n        \"name\": \"Top Level Stack\",\n        \"source_range\": null,\n        \"effects\": [],\n        \"markers\": [],\n        \"enabled\": true,\n        \"color\": null,\n        \"children\": [\n            {\n                \"OTIO_SCHEMA\": \"Track.1\",\n                \"metadata\": {},\n                \"name\": \"Top Level Track\",\n                \"source_range\": null,\n                \"effects\": [],\n                \"markers\": [],\n                \"enabled\": true,\n                \"color\": null,\n                \"children\": [\n                    {\n                        \"OTIO_SCHEMA\": \"Clip.1\",\n                        \"color\": null,\n                        \"effects\": [],\n                        \"enabled\": true,\n                        \"markers\": [],\n                        \"media_reference\": {\n                            \"OTIO_SCHEMA\": \"MissingReference.1\",\n                            \"available_image_bounds\": null,\n                            \"available_range\": null,\n                            \"metadata\": {},\n                            \"name\": \"\"\n                        },\n                        \"metadata\": {},\n                        \"name\": \"Normal Clip 1\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 238.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 135.0\n                            }\n                        }\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Stack.1\",\n                        \"metadata\": {},\n                        \"name\": \"Nested Stack 1\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 31.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null,\n                        \"children\": [\n                            {\n                                \"OTIO_SCHEMA\": \"Clip.1\",\n                                \"color\": null,\n                                \"effects\": [],\n                                \"enabled\": true,\n                                \"markers\": [],\n                                \"media_reference\": {\n                                    \"OTIO_SCHEMA\": \"MissingReference.1\",\n                                    \"available_image_bounds\": null,\n                                    \"available_range\": null,\n                                    \"metadata\": {},\n                                    \"name\": \"\"\n                                },\n                                \"metadata\": {},\n                                \"name\": \"Clip Inside A Stack 1\",\n                                \"source_range\": {\n                                    \"OTIO_SCHEMA\": \"TimeRange.1\",\n                                    \"duration\": {\n                                        \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                        \"rate\": 24.0,\n                                        \"value\": 37.0\n                                    },\n                                    \"start_time\": {\n                                        \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                        \"rate\": 24.0,\n                                        \"value\": 373.0\n                                    }\n                                }\n                            }\n                        ]\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Clip.1\",\n                        \"color\": null,\n                        \"effects\": [],\n                        \"enabled\": true,\n                        \"markers\": [],\n                        \"media_reference\": {\n                            \"OTIO_SCHEMA\": \"MissingReference.1\",\n                            \"available_image_bounds\": null,\n                            \"available_range\": null,\n                            \"metadata\": {},\n                            \"name\": \"\"\n                        },\n                        \"metadata\": {},\n                        \"name\": \"Normal Clip 2\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 33.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 101.0\n                            }\n                        }\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Stack.1\",\n                        \"metadata\": {},\n                        \"name\": \"Nested Stack 2 (with effects)\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 29.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [\n                            {\n                                \"OTIO_SCHEMA\": \"LinearTimeWarp.1\",\n                                \"metadata\": {},\n                                \"name\": \"\",\n                                \"effect_name\": \"LinearTimeWarp\",\n                                \"enabled\": true,\n                                \"time_scalar\": 0.8545454551724138\n                            }\n                        ],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null,\n                        \"children\": [\n                            {\n                                \"OTIO_SCHEMA\": \"Clip.1\",\n                                \"color\": null,\n                                \"effects\": [],\n                                \"enabled\": true,\n                                \"markers\": [],\n                                \"media_reference\": {\n                                    \"OTIO_SCHEMA\": \"MissingReference.1\",\n                                    \"available_image_bounds\": null,\n                                    \"available_range\": null,\n                                    \"metadata\": {},\n                                    \"name\": \"\"\n                                },\n                                \"metadata\": {},\n                                \"name\": \"Clip Inside A Stack 2\",\n                                \"source_range\": {\n                                    \"OTIO_SCHEMA\": \"TimeRange.1\",\n                                    \"duration\": {\n                                        \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                        \"rate\": 24.0,\n                                        \"value\": 24.0\n                                    },\n                                    \"start_time\": {\n                                        \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                        \"rate\": 24.0,\n                                        \"value\": 429.0\n                                    }\n                                }\n                            }\n                        ]\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Clip.1\",\n                        \"color\": null,\n                        \"effects\": [],\n                        \"enabled\": true,\n                        \"markers\": [],\n                        \"media_reference\": {\n                            \"OTIO_SCHEMA\": \"MissingReference.1\",\n                            \"available_image_bounds\": null,\n                            \"available_range\": null,\n                            \"metadata\": {},\n                            \"name\": \"\"\n                        },\n                        \"metadata\": {},\n                        \"name\": \"Normal Clip 3\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 63.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 179.0\n                            }\n                        }\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Track.1\",\n                        \"metadata\": {},\n                        \"name\": \"Nested Track\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 4.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [\n                            {\n                                \"OTIO_SCHEMA\": \"FreezeFrame.1\",\n                                \"metadata\": {},\n                                \"name\": \"\",\n                                \"effect_name\": \"FreezeFrame\",\n                                \"enabled\": true,\n                                \"time_scalar\": 0.0\n                            }\n                        ],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null,\n                        \"children\": [\n                            {\n                                \"OTIO_SCHEMA\": \"Clip.1\",\n                                \"color\": null,\n                                \"effects\": [],\n                                \"enabled\": true,\n                                \"markers\": [],\n                                \"media_reference\": {\n                                    \"OTIO_SCHEMA\": \"MissingReference.1\",\n                                    \"available_image_bounds\": null,\n                                    \"available_range\": null,\n                                    \"metadata\": {},\n                                    \"name\": \"\"\n                                },\n                                \"metadata\": {},\n                                \"name\": \"Clip Inside A Track\",\n                                \"source_range\": {\n                                    \"OTIO_SCHEMA\": \"TimeRange.1\",\n                                    \"duration\": {\n                                        \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                        \"rate\": 24.0,\n                                        \"value\": 1.0\n                                    },\n                                    \"start_time\": {\n                                        \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                        \"rate\": 24.0,\n                                        \"value\": 471.0\n                                    }\n                                }\n                            }\n                        ],\n                        \"kind\": \"Video\"\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Clip.1\",\n                        \"color\": null,\n                        \"effects\": [],\n                        \"enabled\": true,\n                        \"markers\": [],\n                        \"media_reference\": {\n                            \"OTIO_SCHEMA\": \"MissingReference.1\",\n                            \"available_image_bounds\": null,\n                            \"available_range\": null,\n                            \"metadata\": {},\n                            \"name\": \"\"\n                        },\n                        \"metadata\": {},\n                        \"name\": \"Normal Clip 4\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 238.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 135.0\n                            }\n                        }\n                    }\n                ],\n                \"kind\": \"Video\"\n            }\n        ]\n    }\n}",
+ "answers": {
+  "duration": {
+   "ok": [
+    636.0,
+    24.0
+   ]
+  },
+  "items": [
+   {
+    "path": [
+     0
+    ],
+    "schema": "Track",
+    "name": "Top Level Track",
+    "range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       636.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       636.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      636.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       636.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       636.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       636.0,
+       24.0
+      ]
+     ]
+    }
+   },
+   {
+    "path": [
+     0,
+     0
+    ],
+    "schema": "Clip",
+    "name": "Normal Clip 1",
+    "range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       238.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       238.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      238.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       135.0,
+       24.0
+      ],
+      [
+       238.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       135.0,
+       24.0
+      ],
+      [
+       238.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "CannotComputeAvailableRangeError"
+    }
+   },
+   {
+    "path": [
+     0,
+     1
+    ],
+    "schema": "Stack",
+    "name": "Nested Stack 1",
+    "range_in_parent": {
+     "ok": [
+      [
+       238.0,
+       24.0
+      ],
+      [
+       31.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       238.0,
+       24.0
+      ],
+      [
+       31.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      31.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       31.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       31.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       37.0,
+       24.0
+      ]
+     ]
+    }
+   },
+   {
+    "path": [
+     0,
+     1,
+     0
+    ],
+    "schema": "Clip",
+    "name": "Clip Inside A Stack 1",
+    "range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       37.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       31.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      37.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       373.0,
+       24.0
+      ],
+      [
+       37.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       373.0,
+       24.0
+      ],
+      [
+       37.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "CannotComputeAvailableRangeError"
+    }
+   },
+   {
+    "path": [
+     0,
+     2
+    ],
+    "schema": "Clip",
+    "name": "Normal Clip 2",
+    "range_in_parent": {
+     "ok": [
+      [
+       269.0,
+       24.0
+      ],
+      [
+       33.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       269.0,
+       24.0
+      ],
+      [
+       33.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      33.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       101.0,
+       24.0
+      ],
+      [
+       33.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       101.0,
+       24.0
+      ],
+      [
+       33.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "CannotComputeAvailableRangeError"
+    }
+   },
+   {
+    "path": [
+     0,
+     3
+    ],
+    "schema": "Stack",
+    "name": "Nested Stack 2 (with effects)",
+    "range_in_parent": {
+     "ok": [
+      [
+       302.0,
+       24.0
+      ],
+      [
+       29.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       302.0,
+       24.0
+      ],
+      [
+       29.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      29.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       29.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       29.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       24.0,
+       24.0
+      ]
+     ]
+    }
+   },
+   {
+    "path": [
+     0,
+     3,
+     0
+    ],
+    "schema": "Clip",
+    "name": "Clip Inside A Stack 2",
+    "range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       24.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       24.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      24.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       429.0,
+       24.0
+      ],
+      [
+       24.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       429.0,
+       24.0
+      ],
+      [
+       24.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "CannotComputeAvailableRangeError"
+    }
+   },
+   {
+    "path": [
+     0,
+     4
+    ],
+    "schema": "Clip",
+    "name": "Normal Clip 3",
+    "range_in_parent": {
+     "ok": [
+      [
+       331.0,
+       24.0
+      ],
+      [
+       63.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       331.0,
+       24.0
+      ],
+      [
+       63.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      63.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       179.0,
+       24.0
+      ],
+      [
+       63.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       179.0,
+       24.0
+      ],
+      [
+       63.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "CannotComputeAvailableRangeError"
+    }
+   },
+   {
+    "path": [
+     0,
+     5
+    ],
+    "schema": "Track",
+    "name": "Nested Track",
+    "range_in_parent": {
+     "ok": [
+      [
+       394.0,
+       24.0
+      ],
+      [
+       4.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       394.0,
+       24.0
+      ],
+      [
+       4.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      4.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       4.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       4.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       1.0,
+       24.0
+      ]
+     ]
+    }
+   },
+   {
+    "path": [
+     0,
+     5,
+     0
+    ],
+    "schema": "Clip",
+    "name": "Clip Inside A Track",
+    "range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       1.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       1.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      1.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       471.0,
+       24.0
+      ],
+      [
+       1.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       471.0,
+       24.0
+      ],
+      [
+       1.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "CannotComputeAvailableRangeError"
+    }
+   },
+   {
+    "path": [
+     0,
+     6
+    ],
+    "schema": "Clip",
+    "name": "Normal Clip 4",
+    "range_in_parent": {
+     "ok": [
+      [
+       398.0,
+       24.0
+      ],
+      [
+       238.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       398.0,
+       24.0
+      ],
+      [
+       238.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      238.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       135.0,
+       24.0
+      ],
+      [
+       238.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       135.0,
+       24.0
+      ],
+      [
+       238.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "CannotComputeAvailableRangeError"
+    }
+   }
+  ],
+  "child_at_time": [
+   {
+    "frame": 0,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": [
+      0
+     ]
+    }
+   },
+   {
+    "frame": 0,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "frame": 1,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": [
+      0
+     ]
+    }
+   },
+   {
+    "frame": 1,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "frame": 212,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": [
+      0
+     ]
+    }
+   },
+   {
+    "frame": 212,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "frame": 318,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": [
+      0
+     ]
+    }
+   },
+   {
+    "frame": 318,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": [
+      0,
+      3,
+      0
+     ]
+    }
+   },
+   {
+    "frame": 635,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": [
+      0
+     ]
+    }
+   },
+   {
+    "frame": 635,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "frame": 636,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": null
+    }
+   },
+   {
+    "frame": 636,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": null
+    }
+   }
+  ],
+  "find_clips": {
+   "ok": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3,
+     0
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5,
+     0
+    ],
+    [
+     0,
+     6
+    ]
+   ]
+  },
+  "find_clips_range": {
+   "range": [
+    [
+     159.0,
+     24.0
+    ],
+    [
+     212.0,
+     24.0
+    ]
+   ],
+   "result": {
+    "ok": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      4
+     ]
+    ]
+   }
+  },
+  "transformed_time": [
+   {
+    "to": [
+     0,
+     0
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      135.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     0
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      136.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     0
+    ],
+    "frame": 212,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      347.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     0
+    ],
+    "frame": 318,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      453.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     0,
+     0
+    ],
+    "value": 135.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      0.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     1,
+     0
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      135.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     1,
+     0
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      136.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     1,
+     0
+    ],
+    "frame": 212,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      347.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     1,
+     0
+    ],
+    "frame": 318,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      453.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     0,
+     1,
+     0
+    ],
+    "value": 373.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      238.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     2
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -168.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     2
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -167.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     2
+    ],
+    "frame": 212,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      44.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     2
+    ],
+    "frame": 318,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      150.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     0,
+     2
+    ],
+    "value": 101.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      269.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     3,
+     0
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      127.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     3,
+     0
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      128.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     3,
+     0
+    ],
+    "frame": 212,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      339.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     3,
+     0
+    ],
+    "frame": 318,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      445.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     0,
+     3,
+     0
+    ],
+    "value": 429.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      302.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     4
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -152.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     4
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -151.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     4
+    ],
+    "frame": 212,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      60.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     4
+    ],
+    "frame": 318,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      166.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     0,
+     4
+    ],
+    "value": 179.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      331.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     5,
+     0
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      77.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     5,
+     0
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      78.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     5,
+     0
+    ],
+    "frame": 212,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      289.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     5,
+     0
+    ],
+    "frame": 318,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      395.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     0,
+     5,
+     0
+    ],
+    "value": 471.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      394.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     6
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -263.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     6
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -262.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     6
+    ],
+    "frame": 212,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -51.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     6
+    ],
+    "frame": 318,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      55.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     0,
+     6
+    ],
+    "value": 135.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      398.0,
+      24.0
+     ]
+    }
+   }
+  ],
+  "flatten": {
+   "ok": [
+    [
+     "Clip",
+     "Normal Clip 1",
+     [
+      [
+       135.0,
+       24.0
+      ],
+      [
+       238.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Stack",
+     "Nested Stack 1",
+     [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       31.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Clip",
+     "Normal Clip 2",
+     [
+      [
+       101.0,
+       24.0
+      ],
+      [
+       33.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Stack",
+     "Nested Stack 2 (with effects)",
+     [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       29.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Clip",
+     "Normal Clip 3",
+     [
+      [
+       179.0,
+       24.0
+      ],
+      [
+       63.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Track",
+     "Nested Track",
+     [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       4.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Clip",
+     "Normal Clip 4",
+     [
+      [
+       135.0,
+       24.0
+      ],
+      [
+       238.0,
+       24.0
+      ]
+     ]
+    ]
+   ]
+  },
+  "trimmed": [
+   {
+    "track": 0,
+    "range": [
+     [
+      159.0,
+      24.0
+     ],
+     [
+      212.0,
+      24.0
+     ]
+    ],
+    "result": {
+     "ok": [
+      [
+       "Clip",
+       "Normal Clip 1",
+       [
+        [
+         294.0,
+         24.0
+        ],
+        [
+         79.0,
+         24.0
+        ]
+       ]
+      ],
+      [
+       "Stack",
+       "Nested Stack 1",
+       [
+        [
+         0.0,
+         24.0
+        ],
+        [
+         31.0,
+         24.0
+        ]
+       ]
+      ],
+      [
+       "Clip",
+       "Normal Clip 2",
+       [
+        [
+         101.0,
+         24.0
+        ],
+        [
+         33.0,
+         24.0
+        ]
+       ]
+      ],
+      [
+       "Stack",
+       "Nested Stack 2 (with effects)",
+       [
+        [
+         0.0,
+         24.0
+        ],
+        [
+         29.0,
+         24.0
+        ]
+       ]
+      ],
+      [
+       "Clip",
+       "Normal Clip 3",
+       [
+        [
+         179.0,
+         24.0
+        ],
+        [
+         40.0,
+         24.0
+        ]
+       ]
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}

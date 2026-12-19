@@ -1,0 +1,1794 @@
+{
+ "written": "{\n    \"OTIO_SCHEMA\": \"Timeline.1\",\n    \"metadata\": {},\n    \"name\": \"OTIO TEST - multitrack.Exported.01\",\n    \"global_start_time\": null,\n    \"tracks\": {\n        \"OTIO_SCHEMA\": \"Stack.1\",\n        \"metadata\": {},\n        \"name\": \"NestedScope\",\n        \"source_range\": null,\n        \"effects\": [],\n        \"markers\": [],\n        \"enabled\": true,\n        \"color\": null,\n        \"children\": [\n            {\n                \"OTIO_SCHEMA\": \"Track.1\",\n                \"metadata\": {},\n                \"name\": \"Sequence\",\n                \"source_range\": null,\n                \"effects\": [],\n                \"markers\": [],\n                \"enabled\": true,\n                \"color\": null,\n                \"children\": [\n                    {\n                        \"OTIO_SCHEMA\": \"Clip.2\",\n                        \"metadata\": {},\n                        \"name\": \"tech.fux (loop)-HD.mp4\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 720.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null,\n                        \"media_references\": {\n                            \"DEFAULT_MEDIA\": {\n                                \"OTIO_SCHEMA\": \"MissingReference.1\",\n                                \"metadata\": {},\n                                \"name\": \"\",\n                                \"available_range\": null,\n                                \"available_image_bounds\": null\n                            }\n                        },\n                        \"active_media_reference_key\": \"DEFAULT_MEDIA\"\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Gap.1\",\n                        \"metadata\": {},\n                        \"name\": \"Filler\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 83.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Clip.2\",\n                        \"metadata\": {},\n                        \"name\": \"out-b (loop)-HD.mp4\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 722.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null,\n                        \"media_references\": {\n                            \"DEFAULT_MEDIA\": {\n                                \"OTIO_SCHEMA\": \"MissingReference.1\",\n                                \"metadata\": {},\n                                \"name\": \"\",\n                                \"available_range\": null,\n                                \"available_image_bounds\": null\n                            }\n                        },\n                        \"active_media_reference_key\": \"DEFAULT_MEDIA\"\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Gap.1\",\n                        \"metadata\": {},\n                        \"name\": \"Filler 2\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 432.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Clip.2\",\n                        \"metadata\": {},\n                        \"name\": \"brokchrd (loop)-HD.mp4\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 720.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null,\n                        \"media_references\": {\n                            \"DEFAULT_MEDIA\": {\n                                \"OTIO_SCHEMA\": \"MissingReference.1\",\n                                \"metadata\": {},\n                                \"name\": \"\",\n                                \"available_range\": null,\n                                \"available_image_bounds\": null\n                            }\n                        },\n                        \"active_media_reference_key\": \"DEFAULT_MEDIA\"\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Gap.1\",\n                        \"metadata\": {},\n                        \"name\": \"Filler 3\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 605.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null\n                    }\n                ],\n                \"kind\": \"Video\"\n            },\n            {\n                \"OTIO_SCHEMA\": \"Track.1\",\n                \"metadata\": {},\n                \"name\": \"Sequence 2\",\n                \"source_range\": null,\n                \"effects\": [],\n                \"markers\": [],\n                \"enabled\": true,\n                \"color\": null,\n                \"children\": [\n                    {\n                        \"OTIO_SCHEMA\": \"Gap.1\",\n                        \"metadata\": {},\n                        \"name\": \"ScopeReference\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 482.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Clip.2\",\n                        \"metadata\": {},\n                        \"name\": \"t-hawk (loop)-HD.mp4\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 480.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null,\n                        \"media_references\": {\n                            \"DEFAULT_MEDIA\": {\n                                \"OTIO_SCHEMA\": \"MissingReference.1\",\n                                \"metadata\": {},\n                                \"name\": \"\",\n                                \"available_range\": null,\n                                \"available_image_bounds\": null\n                            }\n                        },\n                        \"active_media_reference_key\": \"DEFAULT_MEDIA\"\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Gap.1\",\n                        \"metadata\": {},\n                        \"name\": \"ScopeReference 2\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 2320.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null\n                    }\n                ],\n                \"kind\": \"Video\"\n            },\n            {\n                \"OTIO_SCHEMA\": \"Track.1\",\n                \"metadata\": {},\n                \"name\": \"Sequence 3\",\n                \"source_range\": null,\n                \"effects\": [],\n                \"markers\": [],\n                \"enabled\": true,\n                \"color\": null,\n                \"children\": [\n                    {\n                        \"OTIO_SCHEMA\": \"Gap.1\",\n                        \"metadata\": {},\n                        \"name\": \"ScopeReference 3\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 1198.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Clip.2\",\n                        \"metadata\": {},\n                        \"name\": \"KOLL-HD.mp4\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 640.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null,\n                        \"media_references\": {\n                            \"DEFAULT_MEDIA\": {\n                                \"OTIO_SCHEMA\": \"MissingReference.1\",\n                                \"metadata\": {},\n                                \"name\": \"\",\n                                \"available_range\": null,\n                                \"available_image_bounds\": null\n                            }\n                        },\n                        \"active_media_reference_key\": \"DEFAULT_MEDIA\"\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Gap.1\",\n                        \"metadata\": {},\n                        \"name\": \"ScopeReference 4\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 1444.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null\n                    }\n                ],\n                \"kind\": \"Video\"\n            }\n        ]\n    }\n}",
+ "written_compact": "{\"OTIO_SCHEMA\":\"Timeline.1\",\"metadata\":{},\"name\":\"OTIO TEST - multitrack.Exported.01\",\"global_start_time\":null,\"tracks\":{\"OTIO_SCHEMA\":\"Stack.1\",\"metadata\":{},\"name\":\"NestedScope\",\"source_range\":null,\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"children\":[{\"OTIO_SCHEMA\":\"Track.1\",\"metadata\":{},\"name\":\"Sequence\",\"source_range\":null,\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"children\":[{\"OTIO_SCHEMA\":\"Clip.2\",\"metadata\":{},\"name\":\"tech.fux (loop)-HD.mp4\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":720.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":0.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"media_references\":{\"DEFAULT_MEDIA\":{\"OTIO_SCHEMA\":\"MissingReference.1\",\"metadata\":{},\"name\":\"\",\"available_range\":null,\"available_image_bounds\":null}},\"active_media_reference_key\":\"DEFAULT_MEDIA\"},{\"OTIO_SCHEMA\":\"Gap.1\",\"metadata\":{},\"name\":\"Filler\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":83.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":0.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null},{\"OTIO_SCHEMA\":\"Clip.2\",\"metadata\":{},\"name\":\"out-b (loop)-HD.mp4\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":722.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":0.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"media_references\":{\"DEFAULT_MEDIA\":{\"OTIO_SCHEMA\":\"MissingReference.1\",\"metadata\":{},\"name\":\"\",\"available_range\":null,\"available_image_bounds\":null}},\"active_media_reference_key\":\"DEFAULT_MEDIA\"},{\"OTIO_SCHEMA\":\"Gap.1\",\"metadata\":{},\"name\":\"Filler 2\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":432.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":0.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null},{\"OTIO_SCHEMA\":\"Clip.2\",\"metadata\":{},\"name\":\"brokchrd (loop)-HD.mp4\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":720.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":0.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"media_references\":{\"DEFAULT_MEDIA\":{\"OTIO_SCHEMA\":\"MissingReference.1\",\"metadata\":{},\"name\":\"\",\"available_range\":null,\"available_image_bounds\":null}},\"active_media_reference_key\":\"DEFAULT_MEDIA\"},{\"OTIO_SCHEMA\":\"Gap.1\",\"metadata\":{},\"name\":\"Filler 3\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":605.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":0.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null}],\"kind\":\"Video\"},{\"OTIO_SCHEMA\":\"Track.1\",\"metadata\":{},\"name\":\"Sequence 2\",\"source_range\":null,\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"children\":[{\"OTIO_SCHEMA\":\"Gap.1\",\"metadata\":{},\"name\":\"ScopeReference\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":482.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":0.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null},{\"OTIO_SCHEMA\":\"Clip.2\",\"metadata\":{},\"name\":\"t-hawk (loop)-HD.mp4\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":480.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":0.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"media_references\":{\"DEFAULT_MEDIA\":{\"OTIO_SCHEMA\":\"MissingReference.1\",\"metadata\":{},\"name\":\"\",\"available_range\":null,\"available_image_bounds\":null}},\"active_media_reference_key\":\"DEFAULT_MEDIA\"},{\"OTIO_SCHEMA\":\"Gap.1\",\"metadata\":{},\"name\":\"ScopeReference 2\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":2320.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":0.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null}],\"kind\":\"Video\"},{\"OTIO_SCHEMA\":\"Track.1\",\"metadata\":{},\"name\":\"Sequence 3\",\"source_range\":null,\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"children\":[{\"OTIO_SCHEMA\":\"Gap.1\",\"metadata\":{},\"name\":\"ScopeReference 3\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":1198.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":0.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null},{\"OTIO_SCHEMA\":\"Clip.2\",\"metadata\":{},\"name\":\"KOLL-HD.mp4\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":640.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":0.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null,\"media_references\":{\"DEFAULT_MEDIA\":{\"OTIO_SCHEMA\":\"MissingReference.1\",\"metadata\":{},\"name\":\"\",\"available_range\":null,\"available_image_bounds\":null}},\"active_media_reference_key\":\"DEFAULT_MEDIA\"},{\"OTIO_SCHEMA\":\"Gap.1\",\"metadata\":{},\"name\":\"ScopeReference 4\",\"source_range\":{\"OTIO_SCHEMA\":\"TimeRange.1\",\"duration\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":1444.0},\"start_time\":{\"OTIO_SCHEMA\":\"RationalTime.1\",\"rate\":24.0,\"value\":0.0}},\"effects\":[],\"markers\":[],\"enabled\":true,\"color\":null}],\"kind\":\"Video\"}]}}",
+ "written_clip1": "{\n    \"OTIO_SCHEMA\": \"Timeline.1\",\n    \"metadata\": {},\n    \"name\": \"OTIO TEST - multitrack.Exported.01\",\n    \"global_start_time\": null,\n    \"tracks\": {\n        \"OTIO_SCHEMA\": \"Stack.1\",\n        \"metadata\": {},\n        \"name\": \"NestedScope\",\n        \"source_range\": null,\n        \"effects\": [],\n        \"markers\": [],\n        \"enabled\": true,\n        \"color\": null,\n        \"children\": [\n            {\n                \"OTIO_SCHEMA\": \"Track.1\",\n                \"metadata\": {},\n                \"name\": \"Sequence\",\n                \"source_range\": null,\n                \"effects\": [],\n                \"markers\": [],\n                \"enabled\": true,\n                \"color\": null,\n                \"children\": [\n                    {\n                        \"OTIO_SCHEMA\": \"Clip.1\",\n                        \"color\": null,\n                        \"effects\": [],\n                        \"enabled\": true,\n                        \"markers\": [],\n                        \"media_reference\": {\n                            \"OTIO_SCHEMA\": \"MissingReference.1\",\n                            \"available_image_bounds\": null,\n                            \"available_range\": null,\n                            \"metadata\": {},\n                            \"name\": \"\"\n                        },\n                        \"metadata\": {},\n                        \"name\": \"tech.fux (loop)-HD.mp4\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 720.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        }\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Gap.1\",\n                        \"metadata\": {},\n                        \"name\": \"Filler\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 83.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Clip.1\",\n                        \"color\": null,\n                        \"effects\": [],\n                        \"enabled\": true,\n                        \"markers\": [],\n                        \"media_reference\": {\n                            \"OTIO_SCHEMA\": \"MissingReference.1\",\n                            \"available_image_bounds\": null,\n                            \"available_range\": null,\n                            \"metadata\": {},\n                            \"name\": \"\"\n                        },\n                        \"metadata\": {},\n                        \"name\": \"out-b (loop)-HD.mp4\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 722.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        }\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Gap.1\",\n                        \"metadata\": {},\n                        \"name\": \"Filler 2\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 432.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Clip.1\",\n                        \"color\": null,\n                        \"effects\": [],\n                        \"enabled\": true,\n                        \"markers\": [],\n                        \"media_reference\": {\n                            \"OTIO_SCHEMA\": \"MissingReference.1\",\n                            \"available_image_bounds\": null,\n                            \"available_range\": null,\n                            \"metadata\": {},\n                            \"name\": \"\"\n                        },\n                        \"metadata\": {},\n                        \"name\": \"brokchrd (loop)-HD.mp4\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 720.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        }\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Gap.1\",\n                        \"metadata\": {},\n                        \"name\": \"Filler 3\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 605.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null\n                    }\n                ],\n                \"kind\": \"Video\"\n            },\n            {\n                \"OTIO_SCHEMA\": \"Track.1\",\n                \"metadata\": {},\n                \"name\": \"Sequence 2\",\n                \"source_range\": null,\n                \"effects\": [],\n                \"markers\": [],\n                \"enabled\": true,\n                \"color\": null,\n                \"children\": [\n                    {\n                        \"OTIO_SCHEMA\": \"Gap.1\",\n                        \"metadata\": {},\n                        \"name\": \"ScopeReference\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 482.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Clip.1\",\n                        \"color\": null,\n                        \"effects\": [],\n                        \"enabled\": true,\n                        \"markers\": [],\n                        \"media_reference\": {\n                            \"OTIO_SCHEMA\": \"MissingReference.1\",\n                            \"available_image_bounds\": null,\n                            \"available_range\": null,\n                            \"metadata\": {},\n                            \"name\": \"\"\n                        },\n                        \"metadata\": {},\n                        \"name\": \"t-hawk (loop)-HD.mp4\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 480.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        }\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Gap.1\",\n                        \"metadata\": {},\n                        \"name\": \"ScopeReference 2\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 2320.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null\n                    }\n                ],\n                \"kind\": \"Video\"\n            },\n            {\n                \"OTIO_SCHEMA\": \"Track.1\",\n                \"metadata\": {},\n                \"name\": \"Sequence 3\",\n                \"source_range\": null,\n                \"effects\": [],\n                \"markers\": [],\n                \"enabled\": true,\n                \"color\": null,\n                \"children\": [\n                    {\n                        \"OTIO_SCHEMA\": \"Gap.1\",\n                        \"metadata\": {},\n                        \"name\": \"ScopeReference 3\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 1198.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Clip.1\",\n                        \"color\": null,\n                        \"effects\": [],\n                        \"enabled\": true,\n                        \"markers\": [],\n                        \"media_reference\": {\n                            \"OTIO_SCHEMA\": \"MissingReference.1\",\n                            \"available_image_bounds\": null,\n                            \"available_range\": null,\n                            \"metadata\": {},\n                            \"name\": \"\"\n                        },\n                        \"metadata\": {},\n                        \"name\": \"KOLL-HD.mp4\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 640.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        }\n                    },\n                    {\n                        \"OTIO_SCHEMA\": \"Gap.1\",\n                        \"metadata\": {},\n                        \"name\": \"ScopeReference 4\",\n                        \"source_range\": {\n                            \"OTIO_SCHEMA\": \"TimeRange.1\",\n                            \"duration\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 1444.0\n                            },\n                            \"start_time\": {\n                                \"OTIO_SCHEMA\": \"RationalTime.1\",\n                                \"rate\": 24.0,\n                                \"value\": 0.0\n                            }\n                        },\n                        \"effects\": [],\n                        \"markers\": [],\n                        \"enabled\": true,\n                        \"color\": null\n                    }\n                ],\n                \"kind\": \"Video\"\n            }\n        ]\n    }\n}",
+ "answers": {
+  "duration": {
+   "ok": [
+    3282.0,
+    24.0
+   ]
+  },
+  "items": [
+   {
+    "path": [
+     0
+    ],
+    "schema": "Track",
+    "name": "Sequence",
+    "range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       3282.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       3282.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      3282.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       3282.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       3282.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       3282.0,
+       24.0
+      ]
+     ]
+    }
+   },
+   {
+    "path": [
+     0,
+     0
+    ],
+    "schema": "Clip",
+    "name": "tech.fux (loop)-HD.mp4",
+    "range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       720.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       720.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      720.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       720.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       720.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "CannotComputeAvailableRangeError"
+    }
+   },
+   {
+    "path": [
+     0,
+     1
+    ],
+    "schema": "Gap",
+    "name": "Filler",
+    "range_in_parent": {
+     "ok": [
+      [
+       720.0,
+       24.0
+      ],
+      [
+       83.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       720.0,
+       24.0
+      ],
+      [
+       83.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      83.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       83.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       83.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "NotImplementedError"
+    }
+   },
+   {
+    "path": [
+     0,
+     2
+    ],
+    "schema": "Clip",
+    "name": "out-b (loop)-HD.mp4",
+    "range_in_parent": {
+     "ok": [
+      [
+       803.0,
+       24.0
+      ],
+      [
+       722.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       803.0,
+       24.0
+      ],
+      [
+       722.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      722.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       722.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       722.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "CannotComputeAvailableRangeError"
+    }
+   },
+   {
+    "path": [
+     0,
+     3
+    ],
+    "schema": "Gap",
+    "name": "Filler 2",
+    "range_in_parent": {
+     "ok": [
+      [
+       1525.0,
+       24.0
+      ],
+      [
+       432.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       1525.0,
+       24.0
+      ],
+      [
+       432.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      432.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       432.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       432.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "NotImplementedError"
+    }
+   },
+   {
+    "path": [
+     0,
+     4
+    ],
+    "schema": "Clip",
+    "name": "brokchrd (loop)-HD.mp4",
+    "range_in_parent": {
+     "ok": [
+      [
+       1957.0,
+       24.0
+      ],
+      [
+       720.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       1957.0,
+       24.0
+      ],
+      [
+       720.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      720.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       720.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       720.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "CannotComputeAvailableRangeError"
+    }
+   },
+   {
+    "path": [
+     0,
+     5
+    ],
+    "schema": "Gap",
+    "name": "Filler 3",
+    "range_in_parent": {
+     "ok": [
+      [
+       2677.0,
+       24.0
+      ],
+      [
+       605.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       2677.0,
+       24.0
+      ],
+      [
+       605.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      605.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       605.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       605.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "NotImplementedError"
+    }
+   },
+   {
+    "path": [
+     1
+    ],
+    "schema": "Track",
+    "name": "Sequence 2",
+    "range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       3282.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       3282.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      3282.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       3282.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       3282.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       3282.0,
+       24.0
+      ]
+     ]
+    }
+   },
+   {
+    "path": [
+     1,
+     0
+    ],
+    "schema": "Gap",
+    "name": "ScopeReference",
+    "range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       482.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       482.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      482.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       482.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       482.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "NotImplementedError"
+    }
+   },
+   {
+    "path": [
+     1,
+     1
+    ],
+    "schema": "Clip",
+    "name": "t-hawk (loop)-HD.mp4",
+    "range_in_parent": {
+     "ok": [
+      [
+       482.0,
+       24.0
+      ],
+      [
+       480.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       482.0,
+       24.0
+      ],
+      [
+       480.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      480.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       480.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       480.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "CannotComputeAvailableRangeError"
+    }
+   },
+   {
+    "path": [
+     1,
+     2
+    ],
+    "schema": "Gap",
+    "name": "ScopeReference 2",
+    "range_in_parent": {
+     "ok": [
+      [
+       962.0,
+       24.0
+      ],
+      [
+       2320.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       962.0,
+       24.0
+      ],
+      [
+       2320.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      2320.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       2320.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       2320.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "NotImplementedError"
+    }
+   },
+   {
+    "path": [
+     2
+    ],
+    "schema": "Track",
+    "name": "Sequence 3",
+    "range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       3282.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       3282.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      3282.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       3282.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       3282.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       3282.0,
+       24.0
+      ]
+     ]
+    }
+   },
+   {
+    "path": [
+     2,
+     0
+    ],
+    "schema": "Gap",
+    "name": "ScopeReference 3",
+    "range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       1198.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       1198.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      1198.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       1198.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       1198.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "NotImplementedError"
+    }
+   },
+   {
+    "path": [
+     2,
+     1
+    ],
+    "schema": "Clip",
+    "name": "KOLL-HD.mp4",
+    "range_in_parent": {
+     "ok": [
+      [
+       1198.0,
+       24.0
+      ],
+      [
+       640.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       1198.0,
+       24.0
+      ],
+      [
+       640.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      640.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       640.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       640.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "CannotComputeAvailableRangeError"
+    }
+   },
+   {
+    "path": [
+     2,
+     2
+    ],
+    "schema": "Gap",
+    "name": "ScopeReference 4",
+    "range_in_parent": {
+     "ok": [
+      [
+       1838.0,
+       24.0
+      ],
+      [
+       1444.0,
+       24.0
+      ]
+     ]
+    },
+    "trimmed_range_in_parent": {
+     "ok": [
+      [
+       1838.0,
+       24.0
+      ],
+      [
+       1444.0,
+       24.0
+      ]
+     ]
+    },
+    "duration": {
+     "ok": [
+      1444.0,
+      24.0
+     ]
+    },
+    "trimmed_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       1444.0,
+       24.0
+      ]
+     ]
+    },
+    "visible_range": {
+     "ok": [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       1444.0,
+       24.0
+      ]
+     ]
+    },
+    "available_range": {
+     "error": "NotImplementedError"
+    }
+   }
+  ],
+  "child_at_time": [
+   {
+    "frame": 0,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": [
+      0
+     ]
+    }
+   },
+   {
+    "frame": 0,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "frame": 1,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": [
+      0
+     ]
+    }
+   },
+   {
+    "frame": 1,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "frame": 1094,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": [
+      0
+     ]
+    }
+   },
+   {
+    "frame": 1094,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": [
+      0,
+      2
+     ]
+    }
+   },
+   {
+    "frame": 1641,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": [
+      0
+     ]
+    }
+   },
+   {
+    "frame": 1641,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": [
+      0,
+      3
+     ]
+    }
+   },
+   {
+    "frame": 3281,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": [
+      0
+     ]
+    }
+   },
+   {
+    "frame": 3281,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": [
+      0,
+      5
+     ]
+    }
+   },
+   {
+    "frame": 3282,
+    "rate": 24.0,
+    "shallow": true,
+    "result": {
+     "ok": null
+    }
+   },
+   {
+    "frame": 3282,
+    "rate": 24.0,
+    "shallow": false,
+    "result": {
+     "ok": null
+    }
+   }
+  ],
+  "find_clips": {
+   "ok": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ]
+  },
+  "find_clips_range": {
+   "range": [
+    [
+     820.0,
+     24.0
+    ],
+    [
+     1094.0,
+     24.0
+    ]
+   ],
+   "result": {
+    "ok": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ]
+   }
+  },
+  "transformed_time": [
+   {
+    "to": [
+     0,
+     0
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      0.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     0
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      1.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     0
+    ],
+    "frame": 1094,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      1094.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     0
+    ],
+    "frame": 1641,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      1641.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     0,
+     0
+    ],
+    "value": 0.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      0.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     2
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -803.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     2
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -802.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     2
+    ],
+    "frame": 1094,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      291.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     2
+    ],
+    "frame": 1641,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      838.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     0,
+     2
+    ],
+    "value": 0.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      803.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     4
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -1957.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     4
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -1956.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     4
+    ],
+    "frame": 1094,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -863.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     0,
+     4
+    ],
+    "frame": 1641,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -316.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     0,
+     4
+    ],
+    "value": 0.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      1957.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     1,
+     1
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -482.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     1,
+     1
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -481.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     1,
+     1
+    ],
+    "frame": 1094,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      612.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     1,
+     1
+    ],
+    "frame": 1641,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      1159.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     1,
+     1
+    ],
+    "value": 0.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      482.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     2,
+     1
+    ],
+    "frame": 0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -1198.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     2,
+     1
+    ],
+    "frame": 1,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -1197.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     2,
+     1
+    ],
+    "frame": 1094,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      -104.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "to": [
+     2,
+     1
+    ],
+    "frame": 1641,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      443.0,
+      24.0
+     ]
+    }
+   },
+   {
+    "from": [
+     2,
+     1
+    ],
+    "value": 0.0,
+    "rate": 24.0,
+    "result": {
+     "ok": [
+      1198.0,
+      24.0
+     ]
+    }
+   }
+  ],
+  "flatten": {
+   "ok": [
+    [
+     "Clip",
+     "tech.fux (loop)-HD.mp4",
+     [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       482.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Clip",
+     "t-hawk (loop)-HD.mp4",
+     [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       480.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Clip",
+     "out-b (loop)-HD.mp4",
+     [
+      [
+       159.0,
+       24.0
+      ],
+      [
+       236.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Clip",
+     "KOLL-HD.mp4",
+     [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       640.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Gap",
+     "Filler 2",
+     [
+      [
+       313.0,
+       24.0
+      ],
+      [
+       119.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Clip",
+     "brokchrd (loop)-HD.mp4",
+     [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       720.0,
+       24.0
+      ]
+     ]
+    ],
+    [
+     "Gap",
+     "Filler 3",
+     [
+      [
+       0.0,
+       24.0
+      ],
+      [
+       605.0,
+       24.0
+      ]
+     ]
+    ]
+   ]
+  },
+  "trimmed": [
+   {
+    "track": 0,
+    "range": [
+     [
+      820.0,
+      24.0
+     ],
+     [
+      1094.0,
+      24.0
+     ]
+    ],
+    "result": {
+     "ok": [
+      [
+       "Clip",
+       "out-b (loop)-HD.mp4",
+       [
+        [
+         17.0,
+         24.0
+        ],
+        [
+         705.0,
+         24.0
+        ]
+       ]
+      ],
+      [
+       "Gap",
+       "Filler 2",
+       [
+        [
+         0.0,
+         24.0
+        ],
+        [
+         389.0,
+         24.0
+        ]
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "track": 1,
+    "range": [
+     [
+      820.0,
+      24.0
+     ],
+     [
+      1094.0,
+      24.0
+     ]
+    ],
+    "result": {
+     "ok": [
+      [
+       "Clip",
+       "t-hawk (loop)-HD.mp4",
+       [
+        [
+         338.0,
+         24.0
+        ],
+        [
+         142.0,
+         24.0
+        ]
+       ]
+      ],
+      [
+       "Gap",
+       "ScopeReference 2",
+       [
+        [
+         0.0,
+         24.0
+        ],
+        [
+         952.0,
+         24.0
+        ]
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "track": 2,
+    "range": [
+     [
+      820.0,
+      24.0
+     ],
+     [
+      1094.0,
+      24.0
+     ]
+    ],
+    "result": {
+     "ok": [
+      [
+       "Gap",
+       "ScopeReference 3",
+       [
+        [
+         820.0,
+         24.0
+        ],
+        [
+         378.0,
+         24.0
+        ]
+       ]
+      ],
+      [
+       "Clip",
+       "KOLL-HD.mp4",
+       [
+        [
+         0.0,
+         24.0
+        ],
+        [
+         640.0,
+         24.0
+        ]
+       ]
+      ],
+      [
+       "Gap",
+       "ScopeReference 4",
+       [
+        [
+         0.0,
+         24.0
+        ],
+        [
+         76.0,
+         24.0
+        ]
+       ]
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}

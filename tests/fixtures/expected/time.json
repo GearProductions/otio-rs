@@ -1,0 +1,8089 @@
+{
+ "to_timecode": [
+  {
+   "value": 0,
+   "rate": 23.976023976023978,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 23.976023976023978,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 23.976023976023978,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 23.976023976023978,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 23.976023976023978,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 23.976023976023978,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 23.976023976023978,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 23.976023976023978,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 23.976023976023978,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 23.976023976023978,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:01:00"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 23.976023976023978,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:01:00"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 23.976023976023978,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 23.976023976023978,
+   "drop": -1,
+   "result": {
+    "ok": "00:01:14:23"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 23.976023976023978,
+   "drop": 0,
+   "result": {
+    "ok": "00:01:14:23"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 23.976023976023978,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 23.976023976023978,
+   "drop": -1,
+   "result": {
+    "ok": "00:01:15:00"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 23.976023976023978,
+   "drop": 0,
+   "result": {
+    "ok": "00:01:15:00"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 23.976023976023978,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 23.976023976023978,
+   "drop": -1,
+   "result": {
+    "ok": "00:01:15:01"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 23.976023976023978,
+   "drop": 0,
+   "result": {
+    "ok": "00:01:15:01"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 23.976023976023978,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 23.976023976023978,
+   "drop": -1,
+   "result": {
+    "ok": "00:12:29:06"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 23.976023976023978,
+   "drop": 0,
+   "result": {
+    "ok": "00:12:29:06"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 23.976023976023978,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 23.976023976023978,
+   "drop": -1,
+   "result": {
+    "ok": "00:12:29:07"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 23.976023976023978,
+   "drop": 0,
+   "result": {
+    "ok": "00:12:29:07"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 23.976023976023978,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 23.976023976023978,
+   "drop": -1,
+   "result": {
+    "ok": "00:59:59:23"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 23.976023976023978,
+   "drop": 0,
+   "result": {
+    "ok": "00:59:59:23"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 23.976023976023978,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 23.976023976023978,
+   "drop": -1,
+   "result": {
+    "ok": "01:00:00:00"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 23.976023976023978,
+   "drop": 0,
+   "result": {
+    "ok": "01:00:00:00"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 23.976023976023978,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 23.976023976023978,
+   "drop": -1,
+   "result": {
+    "ok": "01:14:55:12"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 23.976023976023978,
+   "drop": 0,
+   "result": {
+    "ok": "01:14:55:12"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 23.976023976023978,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 23.976023976023978,
+   "drop": -1,
+   "result": {
+    "ok": "00:59:59:23"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 23.976023976023978,
+   "drop": 0,
+   "result": {
+    "ok": "00:59:59:23"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 23.976023976023978,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 23.976023976023978,
+   "drop": -1,
+   "result": {
+    "ok": "09:52:13:08"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 23.976023976023978,
+   "drop": 0,
+   "result": {
+    "ok": "09:52:13:08"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 23.976023976023978,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 23.976023976023978,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 23.976023976023978,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 23.976023976023978,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 23.976023976023978,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 23.976023976023978,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 23.976023976023978,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 24.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 24.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 24.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 24.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 24.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 24.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 24.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 24.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 24.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 24.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:01:00"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 24.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:01:00"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 24.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 24.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:01:14:23"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 24.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:01:14:23"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 24.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 24.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:01:15:00"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 24.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:01:15:00"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 24.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 24.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:01:15:01"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 24.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:01:15:01"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 24.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 24.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:12:29:06"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 24.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:12:29:06"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 24.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 24.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:12:29:07"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 24.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:12:29:07"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 24.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 24.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:59:59:23"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 24.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:59:59:23"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 24.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 24.0,
+   "drop": -1,
+   "result": {
+    "ok": "01:00:00:00"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 24.0,
+   "drop": 0,
+   "result": {
+    "ok": "01:00:00:00"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 24.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 24.0,
+   "drop": -1,
+   "result": {
+    "ok": "01:14:55:12"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 24.0,
+   "drop": 0,
+   "result": {
+    "ok": "01:14:55:12"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 24.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 24.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:59:59:23"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 24.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:59:59:23"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 24.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 24.0,
+   "drop": -1,
+   "result": {
+    "ok": "09:52:13:08"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 24.0,
+   "drop": 0,
+   "result": {
+    "ok": "09:52:13:08"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 24.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 24.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 24.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 24.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 24.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 24.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 24.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 25.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 25.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 25.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 25.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 25.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 25.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 25.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 25.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 25.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 25.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:24"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 25.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:24"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 25.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 25.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:01:11:24"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 25.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:01:11:24"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 25.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 25.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:01:12:00"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 25.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:01:12:00"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 25.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 25.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:01:12:01"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 25.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:01:12:01"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 25.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 25.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:11:59:07"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 25.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:11:59:07"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 25.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 25.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:11:59:08"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 25.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:11:59:08"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 25.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 25.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:57:35:24"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 25.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:57:35:24"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 25.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 25.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:57:36:00"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 25.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:57:36:00"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 25.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 25.0,
+   "drop": -1,
+   "result": {
+    "ok": "01:11:55:17"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 25.0,
+   "drop": 0,
+   "result": {
+    "ok": "01:11:55:17"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 25.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 25.0,
+   "drop": -1,
+   "result": {
+    "ok": "23:59:59:24"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 25.0,
+   "drop": 0,
+   "result": {
+    "ok": "23:59:59:24"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 25.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 25.0,
+   "drop": -1,
+   "result": {
+    "ok": "07:33:20:00"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 25.0,
+   "drop": 0,
+   "result": {
+    "ok": "07:33:20:00"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 25.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 25.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 25.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 25.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 25.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 25.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 25.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 29.97002997002997,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00;00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 29.97002997002997,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 29.97002997002997,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:00;00"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 29.97002997002997,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00;01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 29.97002997002997,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 29.97002997002997,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:00;01"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 29.97002997002997,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00;23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 29.97002997002997,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 29.97002997002997,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:00;23"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 29.97002997002997,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00;24"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 29.97002997002997,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:24"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 29.97002997002997,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:00;24"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 29.97002997002997,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:59;29"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 29.97002997002997,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:59:29"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 29.97002997002997,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:59;29"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 29.97002997002997,
+   "drop": -1,
+   "result": {
+    "ok": "00:01:00;02"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 29.97002997002997,
+   "drop": 0,
+   "result": {
+    "ok": "00:01:00:00"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 29.97002997002997,
+   "drop": 1,
+   "result": {
+    "ok": "00:01:00;02"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 29.97002997002997,
+   "drop": -1,
+   "result": {
+    "ok": "00:01:00;03"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 29.97002997002997,
+   "drop": 0,
+   "result": {
+    "ok": "00:01:00:01"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 29.97002997002997,
+   "drop": 1,
+   "result": {
+    "ok": "00:01:00;03"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 29.97002997002997,
+   "drop": -1,
+   "result": {
+    "ok": "00:10:00;00"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 29.97002997002997,
+   "drop": 0,
+   "result": {
+    "ok": "00:09:59:12"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 29.97002997002997,
+   "drop": 1,
+   "result": {
+    "ok": "00:10:00;00"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 29.97002997002997,
+   "drop": -1,
+   "result": {
+    "ok": "00:10:00;01"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 29.97002997002997,
+   "drop": 0,
+   "result": {
+    "ok": "00:09:59:13"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 29.97002997002997,
+   "drop": 1,
+   "result": {
+    "ok": "00:10:00;01"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 29.97002997002997,
+   "drop": -1,
+   "result": {
+    "ok": "00:48:02;27"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 29.97002997002997,
+   "drop": 0,
+   "result": {
+    "ok": "00:47:59:29"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 29.97002997002997,
+   "drop": 1,
+   "result": {
+    "ok": "00:48:02;27"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 29.97002997002997,
+   "drop": -1,
+   "result": {
+    "ok": "00:48:02;28"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 29.97002997002997,
+   "drop": 0,
+   "result": {
+    "ok": "00:48:00:00"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 29.97002997002997,
+   "drop": 1,
+   "result": {
+    "ok": "00:48:02;28"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 29.97002997002997,
+   "drop": -1,
+   "result": {
+    "ok": "01:00:00;00"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 29.97002997002997,
+   "drop": 0,
+   "result": {
+    "ok": "00:59:56:12"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 29.97002997002997,
+   "drop": 1,
+   "result": {
+    "ok": "01:00:00;00"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 29.97002997002997,
+   "drop": -1,
+   "result": {
+    "ok": "20:01:12;01"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 29.97002997002997,
+   "drop": 0,
+   "result": {
+    "ok": "19:59:59:29"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 29.97002997002997,
+   "drop": 1,
+   "result": {
+    "ok": "20:01:12;01"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 29.97002997002997,
+   "drop": -1,
+   "result": {
+    "ok": "22:20:33;14"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 29.97002997002997,
+   "drop": 0,
+   "result": {
+    "ok": "22:19:13:02"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 29.97002997002997,
+   "drop": 1,
+   "result": {
+    "ok": "22:20:33;14"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 29.97002997002997,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 29.97002997002997,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 29.97002997002997,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 29.97002997002997,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00;12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 29.97002997002997,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 29.97002997002997,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:00;12"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 30.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 30.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 30.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 30.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 30.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 30.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 30.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 30.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 30.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 30.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:24"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 30.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:24"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 30.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 30.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:59:29"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 30.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:59:29"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 30.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 30.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:01:00:00"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 30.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:01:00:00"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 30.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 30.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:01:00:01"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 30.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:01:00:01"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 30.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 30.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:09:59:12"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 30.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:09:59:12"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 30.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 30.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:09:59:13"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 30.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:09:59:13"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 30.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 30.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:47:59:29"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 30.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:47:59:29"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 30.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 30.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:48:00:00"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 30.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:48:00:00"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 30.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 30.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:59:56:12"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 30.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:59:56:12"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 30.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 30.0,
+   "drop": -1,
+   "result": {
+    "ok": "19:59:59:29"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 30.0,
+   "drop": 0,
+   "result": {
+    "ok": "19:59:59:29"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 30.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 30.0,
+   "drop": -1,
+   "result": {
+    "ok": "22:17:46:20"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 30.0,
+   "drop": 0,
+   "result": {
+    "ok": "22:17:46:20"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 30.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 30.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 30.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 30.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 30.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 30.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 30.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 48.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 48.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 48.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 48.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 48.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 48.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 48.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 48.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 48.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 48.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:24"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 48.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:24"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 48.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 48.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:37:23"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 48.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:37:23"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 48.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 48.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:37:24"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 48.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:37:24"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 48.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 48.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:37:25"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 48.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:37:25"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 48.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 48.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:06:14:30"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 48.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:06:14:30"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 48.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 48.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:06:14:31"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 48.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:06:14:31"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 48.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 48.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:29:59:47"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 48.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:29:59:47"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 48.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 48.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:30:00:00"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 48.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:30:00:00"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 48.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 48.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:37:27:36"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 48.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:37:27:36"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 48.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 48.0,
+   "drop": -1,
+   "result": {
+    "ok": "12:29:59:47"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 48.0,
+   "drop": 0,
+   "result": {
+    "ok": "12:29:59:47"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 48.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 48.0,
+   "drop": -1,
+   "result": {
+    "ok": "04:56:06:32"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 48.0,
+   "drop": 0,
+   "result": {
+    "ok": "04:56:06:32"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 48.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 48.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 48.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 48.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 48.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 48.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 48.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 50.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 50.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 50.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 50.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 50.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 50.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 50.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 50.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 50.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 50.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:24"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 50.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:24"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 50.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 50.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:35:49"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 50.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:35:49"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 50.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 50.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:36:00"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 50.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:36:00"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 50.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 50.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:36:01"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 50.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:36:01"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 50.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 50.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:05:59:32"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 50.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:05:59:32"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 50.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 50.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:05:59:33"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 50.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:05:59:33"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 50.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 50.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:28:47:49"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 50.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:28:47:49"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 50.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 50.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:28:48:00"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 50.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:28:48:00"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 50.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 50.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:35:57:42"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 50.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:35:57:42"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 50.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 50.0,
+   "drop": -1,
+   "result": {
+    "ok": "11:59:59:49"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 50.0,
+   "drop": 0,
+   "result": {
+    "ok": "11:59:59:49"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 50.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 50.0,
+   "drop": -1,
+   "result": {
+    "ok": "03:46:40:00"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 50.0,
+   "drop": 0,
+   "result": {
+    "ok": "03:46:40:00"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 50.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 50.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 50.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 50.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 50.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 50.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 50.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 59.94005994005994,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00;00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 59.94005994005994,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 59.94005994005994,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:00;00"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 59.94005994005994,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00;01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 59.94005994005994,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 59.94005994005994,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:00;01"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 59.94005994005994,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00;23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 59.94005994005994,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 59.94005994005994,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:00;23"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 59.94005994005994,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00;24"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 59.94005994005994,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:24"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 59.94005994005994,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:00;24"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 59.94005994005994,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:29;59"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 59.94005994005994,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:29:59"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 59.94005994005994,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:29;59"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 59.94005994005994,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:30;00"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 59.94005994005994,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:30:00"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 59.94005994005994,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:30;00"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 59.94005994005994,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:30;01"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 59.94005994005994,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:30:01"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 59.94005994005994,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:30;01"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 59.94005994005994,
+   "drop": -1,
+   "result": {
+    "ok": "00:04:59;58"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 59.94005994005994,
+   "drop": 0,
+   "result": {
+    "ok": "00:04:59:42"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 59.94005994005994,
+   "drop": 1,
+   "result": {
+    "ok": "00:04:59;58"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 59.94005994005994,
+   "drop": -1,
+   "result": {
+    "ok": "00:04:59;59"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 59.94005994005994,
+   "drop": 0,
+   "result": {
+    "ok": "00:04:59:43"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 59.94005994005994,
+   "drop": 1,
+   "result": {
+    "ok": "00:04:59;59"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 59.94005994005994,
+   "drop": -1,
+   "result": {
+    "ok": "00:24:01;27"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 59.94005994005994,
+   "drop": 0,
+   "result": {
+    "ok": "00:23:59:59"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 59.94005994005994,
+   "drop": 1,
+   "result": {
+    "ok": "00:24:01;27"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 59.94005994005994,
+   "drop": -1,
+   "result": {
+    "ok": "00:24:01;28"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 59.94005994005994,
+   "drop": 0,
+   "result": {
+    "ok": "00:24:00:00"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 59.94005994005994,
+   "drop": 1,
+   "result": {
+    "ok": "00:24:01;28"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 59.94005994005994,
+   "drop": -1,
+   "result": {
+    "ok": "00:30:00;00"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 59.94005994005994,
+   "drop": 0,
+   "result": {
+    "ok": "00:29:58:12"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 59.94005994005994,
+   "drop": 1,
+   "result": {
+    "ok": "00:30:00;00"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 59.94005994005994,
+   "drop": -1,
+   "result": {
+    "ok": "10:00:35;59"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 59.94005994005994,
+   "drop": 0,
+   "result": {
+    "ok": "09:59:59:59"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 59.94005994005994,
+   "drop": 1,
+   "result": {
+    "ok": "10:00:35;59"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 59.94005994005994,
+   "drop": -1,
+   "result": {
+    "ok": "23:10:16;44"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 59.94005994005994,
+   "drop": 0,
+   "result": {
+    "ok": "23:08:53:20"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 59.94005994005994,
+   "drop": 1,
+   "result": {
+    "ok": "23:10:16;44"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 59.94005994005994,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 59.94005994005994,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 59.94005994005994,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 59.94005994005994,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00;12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 59.94005994005994,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 59.94005994005994,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:00;12"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 60.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 60.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 60.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 60.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 60.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 60.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 60.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 60.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 60.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 60.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:24"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 60.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:24"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 60.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 60.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:29:59"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 60.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:29:59"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 60.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 60.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:30:00"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 60.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:30:00"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 60.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 60.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:30:01"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 60.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:30:01"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 60.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 60.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:04:59:42"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 60.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:04:59:42"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 60.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 60.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:04:59:43"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 60.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:04:59:43"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 60.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 60.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:23:59:59"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 60.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:23:59:59"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 60.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 60.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:24:00:00"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 60.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:24:00:00"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 60.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 60.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:29:58:12"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 60.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:29:58:12"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 60.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 60.0,
+   "drop": -1,
+   "result": {
+    "ok": "09:59:59:59"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 60.0,
+   "drop": 0,
+   "result": {
+    "ok": "09:59:59:59"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 60.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 60.0,
+   "drop": -1,
+   "result": {
+    "ok": "23:08:53:20"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 60.0,
+   "drop": 0,
+   "result": {
+    "ok": "23:08:53:20"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 60.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 60.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 60.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 60.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 60.0,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 60.0,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 60.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 23.98,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 23.98,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 23.98,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 23.98,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 23.98,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 23.98,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 23.98,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 23.98,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 23.98,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 23.98,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:01:00"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 23.98,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:01:00"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 23.98,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 23.98,
+   "drop": -1,
+   "result": {
+    "ok": "00:01:14:23"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 23.98,
+   "drop": 0,
+   "result": {
+    "ok": "00:01:14:23"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 23.98,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 23.98,
+   "drop": -1,
+   "result": {
+    "ok": "00:01:15:00"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 23.98,
+   "drop": 0,
+   "result": {
+    "ok": "00:01:15:00"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 23.98,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 23.98,
+   "drop": -1,
+   "result": {
+    "ok": "00:01:15:01"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 23.98,
+   "drop": 0,
+   "result": {
+    "ok": "00:01:15:01"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 23.98,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 23.98,
+   "drop": -1,
+   "result": {
+    "ok": "00:12:29:06"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 23.98,
+   "drop": 0,
+   "result": {
+    "ok": "00:12:29:06"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 23.98,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 23.98,
+   "drop": -1,
+   "result": {
+    "ok": "00:12:29:07"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 23.98,
+   "drop": 0,
+   "result": {
+    "ok": "00:12:29:07"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 23.98,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 23.98,
+   "drop": -1,
+   "result": {
+    "ok": "00:59:59:23"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 23.98,
+   "drop": 0,
+   "result": {
+    "ok": "00:59:59:23"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 23.98,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 23.98,
+   "drop": -1,
+   "result": {
+    "ok": "01:00:00:00"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 23.98,
+   "drop": 0,
+   "result": {
+    "ok": "01:00:00:00"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 23.98,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 23.98,
+   "drop": -1,
+   "result": {
+    "ok": "01:14:55:12"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 23.98,
+   "drop": 0,
+   "result": {
+    "ok": "01:14:55:12"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 23.98,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 23.98,
+   "drop": -1,
+   "result": {
+    "ok": "00:59:59:23"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 23.98,
+   "drop": 0,
+   "result": {
+    "ok": "00:59:59:23"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 23.98,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 23.98,
+   "drop": -1,
+   "result": {
+    "ok": "09:52:13:08"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 23.98,
+   "drop": 0,
+   "result": {
+    "ok": "09:52:13:08"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 23.98,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 23.98,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 23.98,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 23.98,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 23.98,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00:12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 23.98,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 23.98,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 29.97,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00;00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 29.97,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 29.97,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:00;00"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 29.97,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00;01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 29.97,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 29.97,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:00;01"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 29.97,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00;23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 29.97,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 29.97,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:00;23"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 29.97,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00;24"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 29.97,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:24"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 29.97,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:00;24"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 29.97,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:59;29"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 29.97,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:59:29"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 29.97,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:59;29"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 29.97,
+   "drop": -1,
+   "result": {
+    "ok": "00:01:00;02"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 29.97,
+   "drop": 0,
+   "result": {
+    "ok": "00:01:00:00"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 29.97,
+   "drop": 1,
+   "result": {
+    "ok": "00:01:00;02"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 29.97,
+   "drop": -1,
+   "result": {
+    "ok": "00:01:00;03"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 29.97,
+   "drop": 0,
+   "result": {
+    "ok": "00:01:00:01"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 29.97,
+   "drop": 1,
+   "result": {
+    "ok": "00:01:00;03"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 29.97,
+   "drop": -1,
+   "result": {
+    "ok": "00:10:00;00"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 29.97,
+   "drop": 0,
+   "result": {
+    "ok": "00:09:59:12"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 29.97,
+   "drop": 1,
+   "result": {
+    "ok": "00:10:00;00"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 29.97,
+   "drop": -1,
+   "result": {
+    "ok": "00:10:00;01"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 29.97,
+   "drop": 0,
+   "result": {
+    "ok": "00:09:59:13"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 29.97,
+   "drop": 1,
+   "result": {
+    "ok": "00:10:00;01"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 29.97,
+   "drop": -1,
+   "result": {
+    "ok": "00:48:02;27"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 29.97,
+   "drop": 0,
+   "result": {
+    "ok": "00:47:59:29"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 29.97,
+   "drop": 1,
+   "result": {
+    "ok": "00:48:02;27"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 29.97,
+   "drop": -1,
+   "result": {
+    "ok": "00:48:02;28"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 29.97,
+   "drop": 0,
+   "result": {
+    "ok": "00:48:00:00"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 29.97,
+   "drop": 1,
+   "result": {
+    "ok": "00:48:02;28"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 29.97,
+   "drop": -1,
+   "result": {
+    "ok": "01:00:00;00"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 29.97,
+   "drop": 0,
+   "result": {
+    "ok": "00:59:56:12"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 29.97,
+   "drop": 1,
+   "result": {
+    "ok": "01:00:00;00"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 29.97,
+   "drop": -1,
+   "result": {
+    "ok": "20:01:12;01"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 29.97,
+   "drop": 0,
+   "result": {
+    "ok": "19:59:59:29"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 29.97,
+   "drop": 1,
+   "result": {
+    "ok": "20:01:12;01"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 29.97,
+   "drop": -1,
+   "result": {
+    "ok": "22:20:33;14"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 29.97,
+   "drop": 0,
+   "result": {
+    "ok": "22:19:13:02"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 29.97,
+   "drop": 1,
+   "result": {
+    "ok": "22:20:33;14"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 29.97,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 29.97,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 29.97,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 29.97,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00;12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 29.97,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 29.97,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:00;12"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 59.94,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00;00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 59.94,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:00"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 59.94,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:00;00"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 59.94,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00;01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 59.94,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:01"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 59.94,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:00;01"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 59.94,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00;23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 59.94,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:23"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 59.94,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:00;23"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 59.94,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00;24"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 59.94,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:24"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 59.94,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:00;24"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 59.94,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:29;59"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 59.94,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:29:59"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 59.94,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:29;59"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 59.94,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:30;00"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 59.94,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:30:00"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 59.94,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:30;00"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 59.94,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:30;01"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 59.94,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:30:01"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 59.94,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:30;01"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 59.94,
+   "drop": -1,
+   "result": {
+    "ok": "00:04:59;58"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 59.94,
+   "drop": 0,
+   "result": {
+    "ok": "00:04:59:42"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 59.94,
+   "drop": 1,
+   "result": {
+    "ok": "00:04:59;58"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 59.94,
+   "drop": -1,
+   "result": {
+    "ok": "00:04:59;59"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 59.94,
+   "drop": 0,
+   "result": {
+    "ok": "00:04:59:43"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 59.94,
+   "drop": 1,
+   "result": {
+    "ok": "00:04:59;59"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 59.94,
+   "drop": -1,
+   "result": {
+    "ok": "00:24:01;27"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 59.94,
+   "drop": 0,
+   "result": {
+    "ok": "00:23:59:59"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 59.94,
+   "drop": 1,
+   "result": {
+    "ok": "00:24:01;27"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 59.94,
+   "drop": -1,
+   "result": {
+    "ok": "00:24:01;28"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 59.94,
+   "drop": 0,
+   "result": {
+    "ok": "00:24:00:00"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 59.94,
+   "drop": 1,
+   "result": {
+    "ok": "00:24:01;28"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 59.94,
+   "drop": -1,
+   "result": {
+    "ok": "00:30:00;00"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 59.94,
+   "drop": 0,
+   "result": {
+    "ok": "00:29:58:12"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 59.94,
+   "drop": 1,
+   "result": {
+    "ok": "00:30:00;00"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 59.94,
+   "drop": -1,
+   "result": {
+    "ok": "10:00:35;59"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 59.94,
+   "drop": 0,
+   "result": {
+    "ok": "09:59:59:59"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 59.94,
+   "drop": 1,
+   "result": {
+    "ok": "10:00:35;59"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 59.94,
+   "drop": -1,
+   "result": {
+    "ok": "23:10:16;44"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 59.94,
+   "drop": 0,
+   "result": {
+    "ok": "23:08:53:20"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 59.94,
+   "drop": 1,
+   "result": {
+    "ok": "23:10:16;44"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 59.94,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 59.94,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 59.94,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 59.94,
+   "drop": -1,
+   "result": {
+    "ok": "00:00:00;12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 59.94,
+   "drop": 0,
+   "result": {
+    "ok": "00:00:00:12"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 59.94,
+   "drop": 1,
+   "result": {
+    "ok": "00:00:00;12"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 12.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 12.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 12.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 12.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 12.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 12.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 12.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 12.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 12.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 12.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 12.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 12.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 12.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 12.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 12.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 12.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 12.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 12.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 12.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 12.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 12.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 12.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 12.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 12.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 12.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 12.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 12.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 12.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 12.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 12.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 12.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 12.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 12.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 12.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 12.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 12.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 12.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 12.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 12.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 12.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 12.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 12.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 12.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 12.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 12.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 12.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 12.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 12.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 120.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 120.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 0,
+   "rate": 120.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 120.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 120.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1,
+   "rate": 120.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 120.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 120.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 23,
+   "rate": 120.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 120.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 120.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 24,
+   "rate": 120.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 120.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 120.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1799,
+   "rate": 120.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 120.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 120.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1800,
+   "rate": 120.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 120.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 120.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 1801,
+   "rate": 120.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 120.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 120.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17982,
+   "rate": 120.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 120.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 120.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 17983,
+   "rate": 120.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 120.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 120.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86399,
+   "rate": 120.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 120.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 120.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 86400,
+   "rate": 120.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 120.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 120.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 107892,
+   "rate": 120.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 120.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 120.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 2159999,
+   "rate": 120.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 120.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 120.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 5000000,
+   "rate": 120.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 120.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 120.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": -1,
+   "rate": 120.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 120.0,
+   "drop": -1,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 120.0,
+   "drop": 0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "value": 12.5,
+   "rate": 120.0,
+   "drop": 1,
+   "result": {
+    "error": "ValueError"
+   }
+  }
+ ],
+ "from_timecode": [
+  {
+   "timecode": "00:00:00:00",
+   "rate": 23.976023976023978,
+   "result": {
+    "ok": [
+     0.0,
+     23.976023976023978
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:00",
+   "rate": 24.0,
+   "result": {
+    "ok": [
+     0.0,
+     24.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:00",
+   "rate": 25.0,
+   "result": {
+    "ok": [
+     0.0,
+     25.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:00",
+   "rate": 29.97002997002997,
+   "result": {
+    "ok": [
+     0.0,
+     29.97002997002997
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:00",
+   "rate": 30.0,
+   "result": {
+    "ok": [
+     0.0,
+     30.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:00",
+   "rate": 48.0,
+   "result": {
+    "ok": [
+     0.0,
+     48.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:00",
+   "rate": 50.0,
+   "result": {
+    "ok": [
+     0.0,
+     50.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:00",
+   "rate": 59.94005994005994,
+   "result": {
+    "ok": [
+     0.0,
+     59.94005994005994
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:00",
+   "rate": 60.0,
+   "result": {
+    "ok": [
+     0.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:00",
+   "rate": 23.98,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:00:00:00",
+   "rate": 29.97,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:00:00:00",
+   "rate": 59.94,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:00:00:00",
+   "rate": 12.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:00:00:00",
+   "rate": 120.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "01:00:00:00",
+   "rate": 23.976023976023978,
+   "result": {
+    "ok": [
+     86400.0,
+     23.976023976023978
+    ]
+   }
+  },
+  {
+   "timecode": "01:00:00:00",
+   "rate": 24.0,
+   "result": {
+    "ok": [
+     86400.0,
+     24.0
+    ]
+   }
+  },
+  {
+   "timecode": "01:00:00:00",
+   "rate": 25.0,
+   "result": {
+    "ok": [
+     90000.0,
+     25.0
+    ]
+   }
+  },
+  {
+   "timecode": "01:00:00:00",
+   "rate": 29.97002997002997,
+   "result": {
+    "ok": [
+     108000.0,
+     29.97002997002997
+    ]
+   }
+  },
+  {
+   "timecode": "01:00:00:00",
+   "rate": 30.0,
+   "result": {
+    "ok": [
+     108000.0,
+     30.0
+    ]
+   }
+  },
+  {
+   "timecode": "01:00:00:00",
+   "rate": 48.0,
+   "result": {
+    "ok": [
+     172800.0,
+     48.0
+    ]
+   }
+  },
+  {
+   "timecode": "01:00:00:00",
+   "rate": 50.0,
+   "result": {
+    "ok": [
+     180000.0,
+     50.0
+    ]
+   }
+  },
+  {
+   "timecode": "01:00:00:00",
+   "rate": 59.94005994005994,
+   "result": {
+    "ok": [
+     216000.0,
+     59.94005994005994
+    ]
+   }
+  },
+  {
+   "timecode": "01:00:00:00",
+   "rate": 60.0,
+   "result": {
+    "ok": [
+     216000.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "timecode": "01:00:00:00",
+   "rate": 23.98,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "01:00:00:00",
+   "rate": 29.97,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "01:00:00:00",
+   "rate": 59.94,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "01:00:00:00",
+   "rate": 12.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "01:00:00:00",
+   "rate": 120.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:01:00;02",
+   "rate": 23.976023976023978,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:01:00;02",
+   "rate": 24.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:01:00;02",
+   "rate": 25.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:01:00;02",
+   "rate": 29.97002997002997,
+   "result": {
+    "ok": [
+     1800.0,
+     29.97002997002997
+    ]
+   }
+  },
+  {
+   "timecode": "00:01:00;02",
+   "rate": 30.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:01:00;02",
+   "rate": 48.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:01:00;02",
+   "rate": 50.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:01:00;02",
+   "rate": 59.94005994005994,
+   "result": {
+    "ok": [
+     3598.0,
+     59.94005994005994
+    ]
+   }
+  },
+  {
+   "timecode": "00:01:00;02",
+   "rate": 60.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:01:00;02",
+   "rate": 23.98,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:01:00;02",
+   "rate": 29.97,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:01:00;02",
+   "rate": 59.94,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:01:00;02",
+   "rate": 12.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:01:00;02",
+   "rate": 120.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "01:00:00;00",
+   "rate": 23.976023976023978,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "01:00:00;00",
+   "rate": 24.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "01:00:00;00",
+   "rate": 25.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "01:00:00;00",
+   "rate": 29.97002997002997,
+   "result": {
+    "ok": [
+     107892.0,
+     29.97002997002997
+    ]
+   }
+  },
+  {
+   "timecode": "01:00:00;00",
+   "rate": 30.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "01:00:00;00",
+   "rate": 48.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "01:00:00;00",
+   "rate": 50.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "01:00:00;00",
+   "rate": 59.94005994005994,
+   "result": {
+    "ok": [
+     215784.0,
+     59.94005994005994
+    ]
+   }
+  },
+  {
+   "timecode": "01:00:00;00",
+   "rate": 60.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "01:00:00;00",
+   "rate": 23.98,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "01:00:00;00",
+   "rate": 29.97,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "01:00:00;00",
+   "rate": 59.94,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "01:00:00;00",
+   "rate": 12.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "01:00:00;00",
+   "rate": 120.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:00:00:23",
+   "rate": 23.976023976023978,
+   "result": {
+    "ok": [
+     23.0,
+     23.976023976023978
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:23",
+   "rate": 24.0,
+   "result": {
+    "ok": [
+     23.0,
+     24.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:23",
+   "rate": 25.0,
+   "result": {
+    "ok": [
+     23.0,
+     25.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:23",
+   "rate": 29.97002997002997,
+   "result": {
+    "ok": [
+     23.0,
+     29.97002997002997
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:23",
+   "rate": 30.0,
+   "result": {
+    "ok": [
+     23.0,
+     30.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:23",
+   "rate": 48.0,
+   "result": {
+    "ok": [
+     23.0,
+     48.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:23",
+   "rate": 50.0,
+   "result": {
+    "ok": [
+     23.0,
+     50.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:23",
+   "rate": 59.94005994005994,
+   "result": {
+    "ok": [
+     23.0,
+     59.94005994005994
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:23",
+   "rate": 60.0,
+   "result": {
+    "ok": [
+     23.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:23",
+   "rate": 23.98,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:00:00:23",
+   "rate": 29.97,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:00:00:23",
+   "rate": 59.94,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:00:00:23",
+   "rate": 12.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:00:00:23",
+   "rate": 120.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:00:00:24",
+   "rate": 23.976023976023978,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:00:00:24",
+   "rate": 24.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:00:00:24",
+   "rate": 25.0,
+   "result": {
+    "ok": [
+     24.0,
+     25.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:24",
+   "rate": 29.97002997002997,
+   "result": {
+    "ok": [
+     24.0,
+     29.97002997002997
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:24",
+   "rate": 30.0,
+   "result": {
+    "ok": [
+     24.0,
+     30.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:24",
+   "rate": 48.0,
+   "result": {
+    "ok": [
+     24.0,
+     48.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:24",
+   "rate": 50.0,
+   "result": {
+    "ok": [
+     24.0,
+     50.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:24",
+   "rate": 59.94005994005994,
+   "result": {
+    "ok": [
+     24.0,
+     59.94005994005994
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:24",
+   "rate": 60.0,
+   "result": {
+    "ok": [
+     24.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:24",
+   "rate": 23.98,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:00:00:24",
+   "rate": 29.97,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:00:00:24",
+   "rate": 59.94,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:00:00:24",
+   "rate": 12.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:00:00:24",
+   "rate": 120.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "10:59:59;29",
+   "rate": 23.976023976023978,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "10:59:59;29",
+   "rate": 24.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "10:59:59;29",
+   "rate": 25.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "10:59:59;29",
+   "rate": 29.97002997002997,
+   "result": {
+    "ok": [
+     1186811.0,
+     29.97002997002997
+    ]
+   }
+  },
+  {
+   "timecode": "10:59:59;29",
+   "rate": 30.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "10:59:59;29",
+   "rate": 48.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "10:59:59;29",
+   "rate": 50.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "10:59:59;29",
+   "rate": 59.94005994005994,
+   "result": {
+    "ok": [
+     2373593.0,
+     59.94005994005994
+    ]
+   }
+  },
+  {
+   "timecode": "10:59:59;29",
+   "rate": 60.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "10:59:59;29",
+   "rate": 23.98,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "10:59:59;29",
+   "rate": 29.97,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "10:59:59;29",
+   "rate": 59.94,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "10:59:59;29",
+   "rate": 12.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "10:59:59;29",
+   "rate": 120.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "23:59:59:59",
+   "rate": 23.976023976023978,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "23:59:59:59",
+   "rate": 24.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "23:59:59:59",
+   "rate": 25.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "23:59:59:59",
+   "rate": 29.97002997002997,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "23:59:59:59",
+   "rate": 30.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "23:59:59:59",
+   "rate": 48.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "23:59:59:59",
+   "rate": 50.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "23:59:59:59",
+   "rate": 59.94005994005994,
+   "result": {
+    "ok": [
+     5183999.0,
+     59.94005994005994
+    ]
+   }
+  },
+  {
+   "timecode": "23:59:59:59",
+   "rate": 60.0,
+   "result": {
+    "ok": [
+     5183999.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "timecode": "23:59:59:59",
+   "rate": 23.98,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "23:59:59:59",
+   "rate": 29.97,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "23:59:59:59",
+   "rate": 59.94,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "23:59:59:59",
+   "rate": 12.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "23:59:59:59",
+   "rate": 120.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:10:00;00",
+   "rate": 23.976023976023978,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:10:00;00",
+   "rate": 24.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:10:00;00",
+   "rate": 25.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:10:00;00",
+   "rate": 29.97002997002997,
+   "result": {
+    "ok": [
+     17982.0,
+     29.97002997002997
+    ]
+   }
+  },
+  {
+   "timecode": "00:10:00;00",
+   "rate": 30.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:10:00;00",
+   "rate": 48.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:10:00;00",
+   "rate": 50.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:10:00;00",
+   "rate": 59.94005994005994,
+   "result": {
+    "ok": [
+     35964.0,
+     59.94005994005994
+    ]
+   }
+  },
+  {
+   "timecode": "00:10:00;00",
+   "rate": 60.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:10:00;00",
+   "rate": 23.98,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:10:00;00",
+   "rate": 29.97,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:10:00;00",
+   "rate": 59.94,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:10:00;00",
+   "rate": 12.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:10:00;00",
+   "rate": 120.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "ab:00:00:00",
+   "rate": 23.976023976023978,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "ab:00:00:00",
+   "rate": 24.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "ab:00:00:00",
+   "rate": 25.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "ab:00:00:00",
+   "rate": 29.97002997002997,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "ab:00:00:00",
+   "rate": 30.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "ab:00:00:00",
+   "rate": 48.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "ab:00:00:00",
+   "rate": 50.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "ab:00:00:00",
+   "rate": 59.94005994005994,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "ab:00:00:00",
+   "rate": 60.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "ab:00:00:00",
+   "rate": 23.98,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "ab:00:00:00",
+   "rate": 29.97,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "ab:00:00:00",
+   "rate": 59.94,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "ab:00:00:00",
+   "rate": 12.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "ab:00:00:00",
+   "rate": 120.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "1:2:3:4",
+   "rate": 23.976023976023978,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "1:2:3:4",
+   "rate": 24.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "1:2:3:4",
+   "rate": 25.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "1:2:3:4",
+   "rate": 29.97002997002997,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "1:2:3:4",
+   "rate": 30.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "1:2:3:4",
+   "rate": 48.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "1:2:3:4",
+   "rate": 50.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "1:2:3:4",
+   "rate": 59.94005994005994,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "1:2:3:4",
+   "rate": 60.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "1:2:3:4",
+   "rate": 23.98,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "1:2:3:4",
+   "rate": 29.97,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "1:2:3:4",
+   "rate": 59.94,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "1:2:3:4",
+   "rate": 12.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "1:2:3:4",
+   "rate": 120.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:00:00:00:00",
+   "rate": 23.976023976023978,
+   "result": {
+    "ok": [
+     0.0,
+     23.976023976023978
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:00:00",
+   "rate": 24.0,
+   "result": {
+    "ok": [
+     0.0,
+     24.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:00:00",
+   "rate": 25.0,
+   "result": {
+    "ok": [
+     0.0,
+     25.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:00:00",
+   "rate": 29.97002997002997,
+   "result": {
+    "ok": [
+     0.0,
+     29.97002997002997
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:00:00",
+   "rate": 30.0,
+   "result": {
+    "ok": [
+     0.0,
+     30.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:00:00",
+   "rate": 48.0,
+   "result": {
+    "ok": [
+     0.0,
+     48.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:00:00",
+   "rate": 50.0,
+   "result": {
+    "ok": [
+     0.0,
+     50.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:00:00",
+   "rate": 59.94005994005994,
+   "result": {
+    "ok": [
+     0.0,
+     59.94005994005994
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:00:00",
+   "rate": 60.0,
+   "result": {
+    "ok": [
+     0.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "timecode": "00:00:00:00:00",
+   "rate": 23.98,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:00:00:00:00",
+   "rate": 29.97,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:00:00:00:00",
+   "rate": 59.94,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:00:00:00:00",
+   "rate": 12.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "timecode": "00:00:00:00:00",
+   "rate": 120.0,
+   "result": {
+    "error": "ValueError"
+   }
+  }
+ ],
+ "to_time_string": [
+  {
+   "value": 0,
+   "rate": 23.976023976023978,
+   "result": "00:00:00.0"
+  },
+  {
+   "value": 1,
+   "rate": 23.976023976023978,
+   "result": "00:00:00.041708"
+  },
+  {
+   "value": 23,
+   "rate": 23.976023976023978,
+   "result": "00:00:00.959291"
+  },
+  {
+   "value": 24,
+   "rate": 23.976023976023978,
+   "result": "00:00:01.001"
+  },
+  {
+   "value": 1799,
+   "rate": 23.976023976023978,
+   "result": "00:01:15.033291"
+  },
+  {
+   "value": 1800,
+   "rate": 23.976023976023978,
+   "result": "00:01:15.075"
+  },
+  {
+   "value": 1801,
+   "rate": 23.976023976023978,
+   "result": "00:01:15.116708"
+  },
+  {
+   "value": 17982,
+   "rate": 23.976023976023978,
+   "result": "00:12:29.99925"
+  },
+  {
+   "value": 17983,
+   "rate": 23.976023976023978,
+   "result": "00:12:30.040958"
+  },
+  {
+   "value": 86399,
+   "rate": 23.976023976023978,
+   "result": "01:00:03.558291"
+  },
+  {
+   "value": 86400,
+   "rate": 23.976023976023978,
+   "result": "01:00:03.6"
+  },
+  {
+   "value": 107892,
+   "rate": 23.976023976023978,
+   "result": "01:14:59.9955"
+  },
+  {
+   "value": 2159999,
+   "rate": 23.976023976023978,
+   "result": "01:01:29.958291"
+  },
+  {
+   "value": 5000000,
+   "rate": 23.976023976023978,
+   "result": "09:55:41.666666"
+  },
+  {
+   "value": -1,
+   "rate": 23.976023976023978,
+   "result": "-00:00:00.041708"
+  },
+  {
+   "value": 12.5,
+   "rate": 23.976023976023978,
+   "result": "00:00:00.521354"
+  },
+  {
+   "value": 0,
+   "rate": 24.0,
+   "result": "00:00:00.0"
+  },
+  {
+   "value": 1,
+   "rate": 24.0,
+   "result": "00:00:00.041666"
+  },
+  {
+   "value": 23,
+   "rate": 24.0,
+   "result": "00:00:00.958333"
+  },
+  {
+   "value": 24,
+   "rate": 24.0,
+   "result": "00:00:01.0"
+  },
+  {
+   "value": 1799,
+   "rate": 24.0,
+   "result": "00:01:14.958333"
+  },
+  {
+   "value": 1800,
+   "rate": 24.0,
+   "result": "00:01:15.0"
+  },
+  {
+   "value": 1801,
+   "rate": 24.0,
+   "result": "00:01:15.041666"
+  },
+  {
+   "value": 17982,
+   "rate": 24.0,
+   "result": "00:12:29.25"
+  },
+  {
+   "value": 17983,
+   "rate": 24.0,
+   "result": "00:12:29.291666"
+  },
+  {
+   "value": 86399,
+   "rate": 24.0,
+   "result": "00:59:59.958333"
+  },
+  {
+   "value": 86400,
+   "rate": 24.0,
+   "result": "01:00:00.0"
+  },
+  {
+   "value": 107892,
+   "rate": 24.0,
+   "result": "01:14:55.5"
+  },
+  {
+   "value": 2159999,
+   "rate": 24.0,
+   "result": "00:59:59.958333"
+  },
+  {
+   "value": 5000000,
+   "rate": 24.0,
+   "result": "09:52:13.333333"
+  },
+  {
+   "value": -1,
+   "rate": 24.0,
+   "result": "-00:00:00.041666"
+  },
+  {
+   "value": 12.5,
+   "rate": 24.0,
+   "result": "00:00:00.520833"
+  },
+  {
+   "value": 0,
+   "rate": 25.0,
+   "result": "00:00:00.0"
+  },
+  {
+   "value": 1,
+   "rate": 25.0,
+   "result": "00:00:00.04"
+  },
+  {
+   "value": 23,
+   "rate": 25.0,
+   "result": "00:00:00.92"
+  },
+  {
+   "value": 24,
+   "rate": 25.0,
+   "result": "00:00:00.96"
+  },
+  {
+   "value": 1799,
+   "rate": 25.0,
+   "result": "00:01:11.96"
+  },
+  {
+   "value": 1800,
+   "rate": 25.0,
+   "result": "00:01:12.0"
+  },
+  {
+   "value": 1801,
+   "rate": 25.0,
+   "result": "00:01:12.04"
+  },
+  {
+   "value": 17982,
+   "rate": 25.0,
+   "result": "00:11:59.28"
+  },
+  {
+   "value": 17983,
+   "rate": 25.0,
+   "result": "00:11:59.32"
+  },
+  {
+   "value": 86399,
+   "rate": 25.0,
+   "result": "00:57:35.96"
+  },
+  {
+   "value": 86400,
+   "rate": 25.0,
+   "result": "00:57:36.0"
+  },
+  {
+   "value": 107892,
+   "rate": 25.0,
+   "result": "01:11:55.68"
+  },
+  {
+   "value": 2159999,
+   "rate": 25.0,
+   "result": "23:59:59.96"
+  },
+  {
+   "value": 5000000,
+   "rate": 25.0,
+   "result": "07:33:20.0"
+  },
+  {
+   "value": -1,
+   "rate": 25.0,
+   "result": "-00:00:00.04"
+  },
+  {
+   "value": 12.5,
+   "rate": 25.0,
+   "result": "00:00:00.5"
+  },
+  {
+   "value": 0,
+   "rate": 29.97002997002997,
+   "result": "00:00:00.0"
+  },
+  {
+   "value": 1,
+   "rate": 29.97002997002997,
+   "result": "00:00:00.033366"
+  },
+  {
+   "value": 23,
+   "rate": 29.97002997002997,
+   "result": "00:00:00.767433"
+  },
+  {
+   "value": 24,
+   "rate": 29.97002997002997,
+   "result": "00:00:00.8008"
+  },
+  {
+   "value": 1799,
+   "rate": 29.97002997002997,
+   "result": "00:01:00.026633"
+  },
+  {
+   "value": 1800,
+   "rate": 29.97002997002997,
+   "result": "00:01:00.06"
+  },
+  {
+   "value": 1801,
+   "rate": 29.97002997002997,
+   "result": "00:01:00.093366"
+  },
+  {
+   "value": 17982,
+   "rate": 29.97002997002997,
+   "result": "00:09:59.9994"
+  },
+  {
+   "value": 17983,
+   "rate": 29.97002997002997,
+   "result": "00:10:00.032766"
+  },
+  {
+   "value": 86399,
+   "rate": 29.97002997002997,
+   "result": "00:48:02.846633"
+  },
+  {
+   "value": 86400,
+   "rate": 29.97002997002997,
+   "result": "00:48:02.88"
+  },
+  {
+   "value": 107892,
+   "rate": 29.97002997002997,
+   "result": "00:59:59.9964"
+  },
+  {
+   "value": 2159999,
+   "rate": 29.97002997002997,
+   "result": "20:01:11.966633"
+  },
+  {
+   "value": 5000000,
+   "rate": 29.97002997002997,
+   "result": "22:20:33.333333"
+  },
+  {
+   "value": -1,
+   "rate": 29.97002997002997,
+   "result": "-00:00:00.033366"
+  },
+  {
+   "value": 12.5,
+   "rate": 29.97002997002997,
+   "result": "00:00:00.417083"
+  },
+  {
+   "value": 0,
+   "rate": 30.0,
+   "result": "00:00:00.0"
+  },
+  {
+   "value": 1,
+   "rate": 30.0,
+   "result": "00:00:00.033333"
+  },
+  {
+   "value": 23,
+   "rate": 30.0,
+   "result": "00:00:00.766666"
+  },
+  {
+   "value": 24,
+   "rate": 30.0,
+   "result": "00:00:00.8"
+  },
+  {
+   "value": 1799,
+   "rate": 30.0,
+   "result": "00:00:59.966666"
+  },
+  {
+   "value": 1800,
+   "rate": 30.0,
+   "result": "00:01:00.0"
+  },
+  {
+   "value": 1801,
+   "rate": 30.0,
+   "result": "00:01:00.033333"
+  },
+  {
+   "value": 17982,
+   "rate": 30.0,
+   "result": "00:09:59.4"
+  },
+  {
+   "value": 17983,
+   "rate": 30.0,
+   "result": "00:09:59.433333"
+  },
+  {
+   "value": 86399,
+   "rate": 30.0,
+   "result": "00:47:59.966666"
+  },
+  {
+   "value": 86400,
+   "rate": 30.0,
+   "result": "00:48:00.0"
+  },
+  {
+   "value": 107892,
+   "rate": 30.0,
+   "result": "00:59:56.4"
+  },
+  {
+   "value": 2159999,
+   "rate": 30.0,
+   "result": "19:59:59.966666"
+  },
+  {
+   "value": 5000000,
+   "rate": 30.0,
+   "result": "22:17:46.666666"
+  },
+  {
+   "value": -1,
+   "rate": 30.0,
+   "result": "-00:00:00.033333"
+  },
+  {
+   "value": 12.5,
+   "rate": 30.0,
+   "result": "00:00:00.416666"
+  },
+  {
+   "value": 0,
+   "rate": 48.0,
+   "result": "00:00:00.0"
+  },
+  {
+   "value": 1,
+   "rate": 48.0,
+   "result": "00:00:00.020833"
+  },
+  {
+   "value": 23,
+   "rate": 48.0,
+   "result": "00:00:00.479166"
+  },
+  {
+   "value": 24,
+   "rate": 48.0,
+   "result": "00:00:00.5"
+  },
+  {
+   "value": 1799,
+   "rate": 48.0,
+   "result": "00:00:37.479166"
+  },
+  {
+   "value": 1800,
+   "rate": 48.0,
+   "result": "00:00:37.5"
+  },
+  {
+   "value": 1801,
+   "rate": 48.0,
+   "result": "00:00:37.520833"
+  },
+  {
+   "value": 17982,
+   "rate": 48.0,
+   "result": "00:06:14.625"
+  },
+  {
+   "value": 17983,
+   "rate": 48.0,
+   "result": "00:06:14.645833"
+  },
+  {
+   "value": 86399,
+   "rate": 48.0,
+   "result": "00:29:59.979166"
+  },
+  {
+   "value": 86400,
+   "rate": 48.0,
+   "result": "00:30:00.0"
+  },
+  {
+   "value": 107892,
+   "rate": 48.0,
+   "result": "00:37:27.75"
+  },
+  {
+   "value": 2159999,
+   "rate": 48.0,
+   "result": "12:29:59.979166"
+  },
+  {
+   "value": 5000000,
+   "rate": 48.0,
+   "result": "04:56:06.666666"
+  },
+  {
+   "value": -1,
+   "rate": 48.0,
+   "result": "-00:00:00.020833"
+  },
+  {
+   "value": 12.5,
+   "rate": 48.0,
+   "result": "00:00:00.260416"
+  },
+  {
+   "value": 0,
+   "rate": 50.0,
+   "result": "00:00:00.0"
+  },
+  {
+   "value": 1,
+   "rate": 50.0,
+   "result": "00:00:00.02"
+  },
+  {
+   "value": 23,
+   "rate": 50.0,
+   "result": "00:00:00.46"
+  },
+  {
+   "value": 24,
+   "rate": 50.0,
+   "result": "00:00:00.48"
+  },
+  {
+   "value": 1799,
+   "rate": 50.0,
+   "result": "00:00:35.98"
+  },
+  {
+   "value": 1800,
+   "rate": 50.0,
+   "result": "00:00:36.0"
+  },
+  {
+   "value": 1801,
+   "rate": 50.0,
+   "result": "00:00:36.02"
+  },
+  {
+   "value": 17982,
+   "rate": 50.0,
+   "result": "00:05:59.64"
+  },
+  {
+   "value": 17983,
+   "rate": 50.0,
+   "result": "00:05:59.66"
+  },
+  {
+   "value": 86399,
+   "rate": 50.0,
+   "result": "00:28:47.98"
+  },
+  {
+   "value": 86400,
+   "rate": 50.0,
+   "result": "00:28:48.0"
+  },
+  {
+   "value": 107892,
+   "rate": 50.0,
+   "result": "00:35:57.84"
+  },
+  {
+   "value": 2159999,
+   "rate": 50.0,
+   "result": "11:59:59.98"
+  },
+  {
+   "value": 5000000,
+   "rate": 50.0,
+   "result": "03:46:40.0"
+  },
+  {
+   "value": -1,
+   "rate": 50.0,
+   "result": "-00:00:00.02"
+  },
+  {
+   "value": 12.5,
+   "rate": 50.0,
+   "result": "00:00:00.25"
+  },
+  {
+   "value": 0,
+   "rate": 59.94005994005994,
+   "result": "00:00:00.0"
+  },
+  {
+   "value": 1,
+   "rate": 59.94005994005994,
+   "result": "00:00:00.016683"
+  },
+  {
+   "value": 23,
+   "rate": 59.94005994005994,
+   "result": "00:00:00.383716"
+  },
+  {
+   "value": 24,
+   "rate": 59.94005994005994,
+   "result": "00:00:00.4004"
+  },
+  {
+   "value": 1799,
+   "rate": 59.94005994005994,
+   "result": "00:00:30.013316"
+  },
+  {
+   "value": 1800,
+   "rate": 59.94005994005994,
+   "result": "00:00:30.03"
+  },
+  {
+   "value": 1801,
+   "rate": 59.94005994005994,
+   "result": "00:00:30.046683"
+  },
+  {
+   "value": 17982,
+   "rate": 59.94005994005994,
+   "result": "00:04:59.9997"
+  },
+  {
+   "value": 17983,
+   "rate": 59.94005994005994,
+   "result": "00:05:00.016383"
+  },
+  {
+   "value": 86399,
+   "rate": 59.94005994005994,
+   "result": "00:24:01.423316"
+  },
+  {
+   "value": 86400,
+   "rate": 59.94005994005994,
+   "result": "00:24:01.44"
+  },
+  {
+   "value": 107892,
+   "rate": 59.94005994005994,
+   "result": "00:29:59.9982"
+  },
+  {
+   "value": 2159999,
+   "rate": 59.94005994005994,
+   "result": "10:00:35.983316"
+  },
+  {
+   "value": 5000000,
+   "rate": 59.94005994005994,
+   "result": "23:10:16.666666"
+  },
+  {
+   "value": -1,
+   "rate": 59.94005994005994,
+   "result": "-00:00:00.016683"
+  },
+  {
+   "value": 12.5,
+   "rate": 59.94005994005994,
+   "result": "00:00:00.208541"
+  },
+  {
+   "value": 0,
+   "rate": 60.0,
+   "result": "00:00:00.0"
+  },
+  {
+   "value": 1,
+   "rate": 60.0,
+   "result": "00:00:00.016666"
+  },
+  {
+   "value": 23,
+   "rate": 60.0,
+   "result": "00:00:00.383333"
+  },
+  {
+   "value": 24,
+   "rate": 60.0,
+   "result": "00:00:00.4"
+  },
+  {
+   "value": 1799,
+   "rate": 60.0,
+   "result": "00:00:29.983333"
+  },
+  {
+   "value": 1800,
+   "rate": 60.0,
+   "result": "00:00:30.0"
+  },
+  {
+   "value": 1801,
+   "rate": 60.0,
+   "result": "00:00:30.016666"
+  },
+  {
+   "value": 17982,
+   "rate": 60.0,
+   "result": "00:04:59.7"
+  },
+  {
+   "value": 17983,
+   "rate": 60.0,
+   "result": "00:04:59.716666"
+  },
+  {
+   "value": 86399,
+   "rate": 60.0,
+   "result": "00:23:59.983333"
+  },
+  {
+   "value": 86400,
+   "rate": 60.0,
+   "result": "00:24:00.0"
+  },
+  {
+   "value": 107892,
+   "rate": 60.0,
+   "result": "00:29:58.2"
+  },
+  {
+   "value": 2159999,
+   "rate": 60.0,
+   "result": "09:59:59.983333"
+  },
+  {
+   "value": 5000000,
+   "rate": 60.0,
+   "result": "23:08:53.333333"
+  },
+  {
+   "value": -1,
+   "rate": 60.0,
+   "result": "-00:00:00.016666"
+  },
+  {
+   "value": 12.5,
+   "rate": 60.0,
+   "result": "00:00:00.208333"
+  },
+  {
+   "value": 0,
+   "rate": 23.98,
+   "result": "00:00:00.0"
+  },
+  {
+   "value": 1,
+   "rate": 23.98,
+   "result": "00:00:00.041701"
+  },
+  {
+   "value": 23,
+   "rate": 23.98,
+   "result": "00:00:00.959132"
+  },
+  {
+   "value": 24,
+   "rate": 23.98,
+   "result": "00:00:01.000834"
+  },
+  {
+   "value": 1799,
+   "rate": 23.98,
+   "result": "00:01:15.020850"
+  },
+  {
+   "value": 1800,
+   "rate": 23.98,
+   "result": "00:01:15.062552"
+  },
+  {
+   "value": 1801,
+   "rate": 23.98,
+   "result": "00:01:15.104253"
+  },
+  {
+   "value": 17982,
+   "rate": 23.98,
+   "result": "00:12:29.874895"
+  },
+  {
+   "value": 17983,
+   "rate": 23.98,
+   "result": "00:12:29.916597"
+  },
+  {
+   "value": 86399,
+   "rate": 23.98,
+   "result": "01:00:02.960800"
+  },
+  {
+   "value": 86400,
+   "rate": 23.98,
+   "result": "01:00:03.002502"
+  },
+  {
+   "value": 107892,
+   "rate": 23.98,
+   "result": "01:14:59.249374"
+  },
+  {
+   "value": 2159999,
+   "rate": 23.98,
+   "result": "01:01:15.020850"
+  },
+  {
+   "value": 5000000,
+   "rate": 23.98,
+   "result": "09:55:07.089241"
+  },
+  {
+   "value": -1,
+   "rate": 23.98,
+   "result": "-00:00:00.041701"
+  },
+  {
+   "value": 12.5,
+   "rate": 23.98,
+   "result": "00:00:00.521267"
+  },
+  {
+   "value": 0,
+   "rate": 29.97,
+   "result": "00:00:00.0"
+  },
+  {
+   "value": 1,
+   "rate": 29.97,
+   "result": "00:00:00.033366"
+  },
+  {
+   "value": 23,
+   "rate": 29.97,
+   "result": "00:00:00.767434"
+  },
+  {
+   "value": 24,
+   "rate": 29.97,
+   "result": "00:00:00.800800"
+  },
+  {
+   "value": 1799,
+   "rate": 29.97,
+   "result": "00:01:00.026693"
+  },
+  {
+   "value": 1800,
+   "rate": 29.97,
+   "result": "00:01:00.060060"
+  },
+  {
+   "value": 1801,
+   "rate": 29.97,
+   "result": "00:01:00.093426"
+  },
+  {
+   "value": 17982,
+   "rate": 29.97,
+   "result": "00:10:00.0"
+  },
+  {
+   "value": 17983,
+   "rate": 29.97,
+   "result": "00:10:00.033366"
+  },
+  {
+   "value": 86399,
+   "rate": 29.97,
+   "result": "00:48:02.849516"
+  },
+  {
+   "value": 86400,
+   "rate": 29.97,
+   "result": "00:48:02.882882"
+  },
+  {
+   "value": 107892,
+   "rate": 29.97,
+   "result": "01:00:00.0"
+  },
+  {
+   "value": 2159999,
+   "rate": 29.97,
+   "result": "20:01:12.038705"
+  },
+  {
+   "value": 5000000,
+   "rate": 29.97,
+   "result": "22:20:33.500166"
+  },
+  {
+   "value": -1,
+   "rate": 29.97,
+   "result": "-00:00:00.033366"
+  },
+  {
+   "value": 12.5,
+   "rate": 29.97,
+   "result": "00:00:00.417083"
+  },
+  {
+   "value": 0,
+   "rate": 59.94,
+   "result": "00:00:00.0"
+  },
+  {
+   "value": 1,
+   "rate": 59.94,
+   "result": "00:00:00.016683"
+  },
+  {
+   "value": 23,
+   "rate": 59.94,
+   "result": "00:00:00.383717"
+  },
+  {
+   "value": 24,
+   "rate": 59.94,
+   "result": "00:00:00.400400"
+  },
+  {
+   "value": 1799,
+   "rate": 59.94,
+   "result": "00:00:30.013346"
+  },
+  {
+   "value": 1800,
+   "rate": 59.94,
+   "result": "00:00:30.030030"
+  },
+  {
+   "value": 1801,
+   "rate": 59.94,
+   "result": "00:00:30.046713"
+  },
+  {
+   "value": 17982,
+   "rate": 59.94,
+   "result": "00:05:00.0"
+  },
+  {
+   "value": 17983,
+   "rate": 59.94,
+   "result": "00:05:00.016683"
+  },
+  {
+   "value": 86399,
+   "rate": 59.94,
+   "result": "00:24:01.424758"
+  },
+  {
+   "value": 86400,
+   "rate": 59.94,
+   "result": "00:24:01.441441"
+  },
+  {
+   "value": 107892,
+   "rate": 59.94,
+   "result": "00:30:00.0"
+  },
+  {
+   "value": 2159999,
+   "rate": 59.94,
+   "result": "10:00:36.019352"
+  },
+  {
+   "value": 5000000,
+   "rate": 59.94,
+   "result": "23:10:16.750083"
+  },
+  {
+   "value": -1,
+   "rate": 59.94,
+   "result": "-00:00:00.016683"
+  },
+  {
+   "value": 12.5,
+   "rate": 59.94,
+   "result": "00:00:00.208541"
+  },
+  {
+   "value": 0,
+   "rate": 12.0,
+   "result": "00:00:00.0"
+  },
+  {
+   "value": 1,
+   "rate": 12.0,
+   "result": "00:00:00.083333"
+  },
+  {
+   "value": 23,
+   "rate": 12.0,
+   "result": "00:00:01.916666"
+  },
+  {
+   "value": 24,
+   "rate": 12.0,
+   "result": "00:00:02.0"
+  },
+  {
+   "value": 1799,
+   "rate": 12.0,
+   "result": "00:02:29.916666"
+  },
+  {
+   "value": 1800,
+   "rate": 12.0,
+   "result": "00:02:30.0"
+  },
+  {
+   "value": 1801,
+   "rate": 12.0,
+   "result": "00:02:30.083333"
+  },
+  {
+   "value": 17982,
+   "rate": 12.0,
+   "result": "00:24:58.5"
+  },
+  {
+   "value": 17983,
+   "rate": 12.0,
+   "result": "00:24:58.583333"
+  },
+  {
+   "value": 86399,
+   "rate": 12.0,
+   "result": "01:59:59.916666"
+  },
+  {
+   "value": 86400,
+   "rate": 12.0,
+   "result": "02:00:00.0"
+  },
+  {
+   "value": 107892,
+   "rate": 12.0,
+   "result": "02:29:51.0"
+  },
+  {
+   "value": 2159999,
+   "rate": 12.0,
+   "result": "01:59:59.916666"
+  },
+  {
+   "value": 5000000,
+   "rate": 12.0,
+   "result": "19:44:26.666666"
+  },
+  {
+   "value": -1,
+   "rate": 12.0,
+   "result": "-00:00:00.083333"
+  },
+  {
+   "value": 12.5,
+   "rate": 12.0,
+   "result": "00:00:01.041666"
+  },
+  {
+   "value": 0,
+   "rate": 120.0,
+   "result": "00:00:00.0"
+  },
+  {
+   "value": 1,
+   "rate": 120.0,
+   "result": "00:00:00.008333"
+  },
+  {
+   "value": 23,
+   "rate": 120.0,
+   "result": "00:00:00.191666"
+  },
+  {
+   "value": 24,
+   "rate": 120.0,
+   "result": "00:00:00.2"
+  },
+  {
+   "value": 1799,
+   "rate": 120.0,
+   "result": "00:00:14.991666"
+  },
+  {
+   "value": 1800,
+   "rate": 120.0,
+   "result": "00:00:15.0"
+  },
+  {
+   "value": 1801,
+   "rate": 120.0,
+   "result": "00:00:15.008333"
+  },
+  {
+   "value": 17982,
+   "rate": 120.0,
+   "result": "00:02:29.85"
+  },
+  {
+   "value": 17983,
+   "rate": 120.0,
+   "result": "00:02:29.858333"
+  },
+  {
+   "value": 86399,
+   "rate": 120.0,
+   "result": "00:11:59.991666"
+  },
+  {
+   "value": 86400,
+   "rate": 120.0,
+   "result": "00:12:00.0"
+  },
+  {
+   "value": 107892,
+   "rate": 120.0,
+   "result": "00:14:59.1"
+  },
+  {
+   "value": 2159999,
+   "rate": 120.0,
+   "result": "04:59:59.991666"
+  },
+  {
+   "value": 5000000,
+   "rate": 120.0,
+   "result": "11:34:26.666666"
+  },
+  {
+   "value": -1,
+   "rate": 120.0,
+   "result": "-00:00:00.008333"
+  },
+  {
+   "value": 12.5,
+   "rate": 120.0,
+   "result": "00:00:00.104166"
+  }
+ ],
+ "from_time_string": [
+  {
+   "text": "00:00:01.5",
+   "rate": 24.0,
+   "result": {
+    "ok": [
+     36.0,
+     24.0
+    ]
+   }
+  },
+  {
+   "text": "00:00:01.5",
+   "rate": 29.97002997002997,
+   "result": {
+    "ok": [
+     44.955044955044954,
+     29.97002997002997
+    ]
+   }
+  },
+  {
+   "text": "1.25",
+   "rate": 24.0,
+   "result": {
+    "ok": [
+     30.0,
+     24.0
+    ]
+   }
+  },
+  {
+   "text": "1.25",
+   "rate": 29.97002997002997,
+   "result": {
+    "ok": [
+     37.46253746253746,
+     29.97002997002997
+    ]
+   }
+  },
+  {
+   "text": "00:01:00",
+   "rate": 24.0,
+   "result": {
+    "ok": [
+     1440.0,
+     24.0
+    ]
+   }
+  },
+  {
+   "text": "00:01:00",
+   "rate": 29.97002997002997,
+   "result": {
+    "ok": [
+     1798.2017982017983,
+     29.97002997002997
+    ]
+   }
+  },
+  {
+   "text": "01:00:00.04166666",
+   "rate": 24.0,
+   "result": {
+    "ok": [
+     86400.99999984,
+     24.0
+    ]
+   }
+  },
+  {
+   "text": "01:00:00.04166666",
+   "rate": 29.97002997002997,
+   "result": {
+    "ok": [
+     107893.35664315683,
+     29.97002997002997
+    ]
+   }
+  },
+  {
+   "text": "-00:00:01.0",
+   "rate": 24.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "text": "-00:00:01.0",
+   "rate": 29.97002997002997,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "text": "00:61:00",
+   "rate": 24.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "text": "00:61:00",
+   "rate": 29.97002997002997,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "text": "1:2:3:4",
+   "rate": 24.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "text": "1:2:3:4",
+   "rate": 29.97002997002997,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "text": "12",
+   "rate": 24.0,
+   "result": {
+    "ok": [
+     288.0,
+     24.0
+    ]
+   }
+  },
+  {
+   "text": "12",
+   "rate": 29.97002997002997,
+   "result": {
+    "ok": [
+     359.64035964035963,
+     29.97002997002997
+    ]
+   }
+  },
+  {
+   "text": "00:00:00.0000001",
+   "rate": 24.0,
+   "result": {
+    "ok": [
+     2.400000000000001e-06,
+     24.0
+    ]
+   }
+  },
+  {
+   "text": "00:00:00.0000001",
+   "rate": 29.97002997002997,
+   "result": {
+    "ok": [
+     2.9970029970029985e-06,
+     29.97002997002997
+    ]
+   }
+  },
+  {
+   "text": "::1",
+   "rate": 24.0,
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  {
+   "text": "::1",
+   "rate": 29.97002997002997,
+   "result": {
+    "error": "ValueError"
+   }
+  }
+ ],
+ "nearest": [
+  [
+   23.976023976023978,
+   23.976023976023978,
+   true
+  ],
+  [
+   24.0,
+   24.0,
+   true
+  ],
+  [
+   25.0,
+   25.0,
+   true
+  ],
+  [
+   29.97002997002997,
+   29.97002997002997,
+   true
+  ],
+  [
+   30.0,
+   30.0,
+   true
+  ],
+  [
+   48.0,
+   48.0,
+   true
+  ],
+  [
+   50.0,
+   50.0,
+   true
+  ],
+  [
+   59.94005994005994,
+   59.94005994005994,
+   true
+  ],
+  [
+   60.0,
+   60.0,
+   true
+  ],
+  [
+   23.98,
+   23.976023976023978,
+   false
+  ],
+  [
+   29.97,
+   29.97002997002997,
+   false
+  ],
+  [
+   59.94,
+   59.94005994005994,
+   false
+  ],
+  [
+   12.0,
+   23.976023976023978,
+   false
+  ],
+  [
+   120.0,
+   60.0,
+   false
+  ]
+ ]
+}
