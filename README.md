@@ -10,7 +10,7 @@ same answers. Tests check this against answers OpenTimelineIO itself gave (below
 
 ```toml
 [dependencies]
-otio = { git = "https://github.com/GearProductions/otio-rs", tag = "v0.2.0" }
+otio = "0.2"
 ```
 
 ```rust
